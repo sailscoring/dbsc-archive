@@ -12,7 +12,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -41,7 +40,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -70,7 +68,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -89,7 +86,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "2022 Summer Series",
@@ -108,7 +104,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Overall",
@@ -150,6 +145,12 @@
           "subPath": "saturday-series-b/beneteau-211",
           "file": "sources/2022/results/series-13.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thu-and-sat-combined",
+          "label": "Thu and Sat Combined"
+        }
       ]
     },
     {
@@ -162,7 +163,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -191,7 +191,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -220,7 +219,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "2022 Summer Series",
@@ -239,7 +237,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Overall",
@@ -283,7 +280,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -302,7 +298,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -331,7 +326,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -360,7 +354,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Overall",
@@ -404,7 +397,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "2022 Summer Series",
@@ -423,7 +415,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Overall",
@@ -460,6 +451,12 @@
           "subPath": "saturday-series-b/j-109",
           "file": "sources/2022/results/series-47.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thu-and-sat-combined",
+          "label": "Thu and Sat Combined"
+        }
       ]
     },
     {
@@ -472,7 +469,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -501,7 +497,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -530,7 +525,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -574,7 +568,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "2022 Summer Series",
@@ -593,7 +586,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Overall",
@@ -630,6 +622,12 @@
           "subPath": "saturday-series-b/sigma-33",
           "file": "sources/2022/results/series-67.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thu-and-sat-combined",
+          "label": "Thu and Sat Combined"
+        }
       ]
     },
     {
@@ -642,7 +640,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -671,7 +668,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -700,7 +696,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -744,7 +739,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "2022 Summer Series",
@@ -757,13 +751,12 @@
       "key": "dbsc-2022-cruisers-3-echo-c-39-ships",
       "id": "827664ae-2786-5bb1-ab01-08c09fa54591",
       "publishedSlug": "2022",
-      "name": "Cruisers 3 Echo (C&#39;ships) — DBSC Summer Series 2022",
+      "name": "Cruisers 3 Echo (C'ships) — DBSC Summer Series 2022",
       "venue": "Dublin Bay",
       "venueUrl": "https://www.dbsc.org",
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "2022 Summer Series",
@@ -782,7 +775,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -811,7 +803,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -840,7 +831,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Overall",
@@ -879,7 +869,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Overall",
@@ -922,13 +911,12 @@
       "key": "dbsc-2022-cruisers-3-irc-c-39-ship",
       "id": "915ca7ff-3200-5a69-af67-f22a58beba85",
       "publishedSlug": "2022",
-      "name": "Cruisers 3 IRC (C&#39;ship) — DBSC Summer Series 2022",
+      "name": "Cruisers 3 IRC (C'ship) — DBSC Summer Series 2022",
       "venue": "Dublin Bay",
       "venueUrl": "https://www.dbsc.org",
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "2022 Summer Series",
@@ -947,7 +935,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "2022 Summer Series",
@@ -966,7 +953,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -995,7 +981,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -1024,7 +1009,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -1068,7 +1052,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "2022 Summer Series",
@@ -1087,7 +1070,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -1116,7 +1098,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -1145,7 +1126,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -1174,7 +1154,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -1203,7 +1182,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -1232,7 +1210,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Thu and Sat Combined",
@@ -1274,6 +1251,12 @@
           "subPath": "saturday-series-b/dragon",
           "file": "sources/2022/results/series-137.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thu-and-sat-combined",
+          "label": "Thu and Sat Combined"
+        }
       ]
     },
     {
@@ -1286,7 +1269,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "2022 Summer Series",
@@ -1325,7 +1307,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -1379,7 +1360,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Overall",
@@ -1433,7 +1413,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "2022 Summer Series",
@@ -1480,6 +1459,12 @@
           "subPath": "saturday-series-b/glen",
           "file": "sources/2022/results/series-167.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thu-and-sat-combined",
+          "label": "Thu and Sat Combined"
+        }
       ]
     },
     {
@@ -1492,7 +1477,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -1546,7 +1530,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -1600,7 +1583,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "2022 Summer Series",
@@ -1639,7 +1621,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -1693,7 +1674,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Thu and Sat Combined",
@@ -1740,6 +1720,12 @@
           "subPath": "saturday-series-b/ruffian-23",
           "file": "sources/2022/results/series-207.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thu-and-sat-combined",
+          "label": "Thu and Sat Combined"
+        }
       ]
     },
     {
@@ -1752,7 +1738,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Overall",
@@ -1794,6 +1779,12 @@
           "subPath": "saturday-series-b/sb20",
           "file": "sources/2022/results/series-214.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "9th-july-starred",
+          "label": "9th July (starred)"
+        }
       ]
     },
     {
@@ -1806,7 +1797,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Sat 3 Sep",
@@ -1825,7 +1815,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Thu and Sat Combined",
@@ -1872,6 +1861,12 @@
           "subPath": "saturday-series-b/shipman",
           "file": "sources/2022/results/series-223.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thu-and-sat-combined",
+          "label": "Thu and Sat Combined"
+        }
       ]
     },
     {
@@ -1884,7 +1879,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Overall",
@@ -1938,7 +1932,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Saturday Overall",
@@ -1987,7 +1980,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
-      "category": "2022",
       "fleets": [
         {
           "name": "Wednesday Series A",
@@ -2021,7 +2013,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -2050,7 +2041,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -2079,7 +2069,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -2098,7 +2087,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "2023 Summer Series",
@@ -2117,7 +2105,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -2125,7 +2112,7 @@
           "file": "sources/2023/results/series-15.html"
         },
         {
-          "name": "Saturday &amp; Thursday Combined",
+          "name": "Saturday & Thursday Combined",
           "subPath": "saturday-amp-thursday-combined/beneteau-211-scratch",
           "file": "sources/2023/results/series-16.html"
         },
@@ -2159,6 +2146,12 @@
           "subPath": "saturday-series-b/beneteau-211",
           "file": "sources/2023/results/series-11.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "saturday-amp-thursday-combined",
+          "label": "Saturday & Thursday Combined"
+        }
       ]
     },
     {
@@ -2171,7 +2164,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -2200,7 +2192,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -2229,7 +2220,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "2023 Summer Series",
@@ -2248,7 +2238,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -2292,7 +2281,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "2023 Summer Series",
@@ -2311,7 +2299,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "2023 Summer Series",
@@ -2330,7 +2317,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -2359,7 +2345,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -2388,7 +2373,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -2432,7 +2416,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "2023 Summer Series",
@@ -2451,7 +2434,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -2495,7 +2477,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -2524,7 +2505,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -2553,7 +2533,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -2597,7 +2576,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "2023 Summer Series",
@@ -2616,7 +2594,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -2660,7 +2637,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -2689,7 +2665,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "2023 Summer Series - Best 15",
@@ -2700,6 +2675,12 @@
           "name": "2023 Summer Series",
           "subPath": "2023-summer-series/cruisers-2-echo-thu-sat",
           "file": "sources/2023/results/series-73.html"
+        }
+      ],
+      "folders": [
+        {
+          "path": "2023-summer-series-best-15",
+          "label": "2023 Summer Series - Best 15"
         }
       ]
     },
@@ -2713,7 +2694,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -2742,7 +2722,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -2786,7 +2765,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "2023 Summer Series",
@@ -2805,7 +2783,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -2834,7 +2811,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -2863,7 +2839,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -2882,7 +2857,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -2931,7 +2905,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "2023 Summer Series",
@@ -2950,7 +2923,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "2023 Summer Series",
@@ -2969,7 +2941,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -2998,7 +2969,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -3027,7 +2997,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -3056,7 +3025,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -3085,7 +3053,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -3114,7 +3081,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -3143,7 +3109,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -3172,7 +3137,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -3201,7 +3165,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "2023 Summer Series",
@@ -3209,7 +3172,7 @@
           "file": "sources/2023/results/series-125.html"
         },
         {
-          "name": "Saturday &amp; Thursday Combined",
+          "name": "Saturday & Thursday Combined",
           "subPath": "saturday-amp-thursday-combined/dragon",
           "file": "sources/2023/results/series-132.html"
         },
@@ -3243,6 +3206,12 @@
           "subPath": "saturday-series-b/dragon",
           "file": "sources/2023/results/series-128.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "saturday-amp-thursday-combined",
+          "label": "Saturday & Thursday Combined"
+        }
       ]
     },
     {
@@ -3255,7 +3224,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -3294,7 +3262,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -3348,7 +3315,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -3402,10 +3368,9 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
-          "name": "Saturday &amp; Thursday Combined",
+          "name": "Saturday & Thursday Combined",
           "subPath": "saturday-amp-thursday-combined/glen",
           "file": "sources/2023/results/series-162.html"
         },
@@ -3449,6 +3414,12 @@
           "subPath": "saturday-series-b/glen",
           "file": "sources/2023/results/series-161.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "saturday-amp-thursday-combined",
+          "label": "Saturday & Thursday Combined"
+        }
       ]
     },
     {
@@ -3461,7 +3432,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -3515,10 +3485,9 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
-          "name": "Saturday &amp; Tuesday Overall",
+          "name": "Saturday & Tuesday Overall",
           "subPath": "saturday-amp-tuesday-overall/laser-radial",
           "file": "sources/2023/results/series-179.html"
         },
@@ -3562,6 +3531,12 @@
           "subPath": "tuesday-series-c/laser-radial",
           "file": "sources/2023/results/series-176.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "saturday-amp-tuesday-overall",
+          "label": "Saturday & Tuesday Overall"
+        }
       ]
     },
     {
@@ -3574,7 +3549,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "2023 Summer Series",
@@ -3628,7 +3602,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -3682,7 +3655,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -3729,6 +3701,12 @@
           "subPath": "saturday-series-b/ruffian-23",
           "file": "sources/2023/results/series-202.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thu-and-sat-combined",
+          "label": "Thu and Sat Combined"
+        }
       ]
     },
     {
@@ -3741,7 +3719,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -3795,7 +3772,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "2023 Summer Series",
@@ -3818,7 +3794,7 @@
           "file": "sources/2023/results/series-218.html"
         },
         {
-          "name": "Saturday &amp; Thursday Combined",
+          "name": "Saturday & Thursday Combined",
           "subPath": "saturday-amp-thursday-combined/shipman",
           "file": "sources/2023/results/series-221.html"
         },
@@ -3842,6 +3818,12 @@
           "subPath": "saturday-series-b/shipman",
           "file": "sources/2023/results/series-216.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "saturday-amp-thursday-combined",
+          "label": "Saturday & Thursday Combined"
+        }
       ]
     },
     {
@@ -3854,7 +3836,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -3908,7 +3889,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -3957,7 +3937,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Weds Series A",
@@ -3991,7 +3970,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2023-04-27",
       "source": "halsail",
-      "category": "2023",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -4010,7 +3988,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Saturday Series A",
@@ -4039,7 +4016,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Thursday Series A",
@@ -4068,7 +4044,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -4087,7 +4062,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Summer Series",
@@ -4106,7 +4080,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -4114,7 +4087,7 @@
           "file": "sources/2024/results/series-9.html"
         },
         {
-          "name": "Thursday &amp; Saturday Combined",
+          "name": "Thursday & Saturday Combined",
           "subPath": "thursday-amp-saturday-combined/beneteau-211-scratch",
           "file": "sources/2024/results/series-17.html"
         },
@@ -4153,6 +4126,12 @@
           "subPath": "2024-saturday-series-b/beneteau-211",
           "file": "sources/2024/results/series-15.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thursday-amp-saturday-combined",
+          "label": "Thursday & Saturday Combined"
+        }
       ]
     },
     {
@@ -4165,7 +4144,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Saturday Series A",
@@ -4194,7 +4172,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Thursday Series A",
@@ -4223,7 +4200,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Summer Series",
@@ -4242,7 +4218,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Thursday Overall",
@@ -4286,7 +4261,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Summer Series",
@@ -4305,7 +4279,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Summer Series",
@@ -4324,7 +4297,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Saturday Series A",
@@ -4353,7 +4325,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Thursday Series A",
@@ -4382,7 +4353,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Thursday Overall",
@@ -4426,7 +4396,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Summer Series",
@@ -4445,7 +4414,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Thursday Overall",
@@ -4453,7 +4421,7 @@
           "file": "sources/2024/results/series-46.html"
         },
         {
-          "name": "Thursday &amp; Saturday Combined",
+          "name": "Thursday & Saturday Combined",
           "subPath": "thursday-amp-saturday-combined/cruisers-1-j109",
           "file": "sources/2024/results/series-52.html"
         },
@@ -4482,6 +4450,12 @@
           "subPath": "2024-saturday-series-b/j-109",
           "file": "sources/2024/results/series-49.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thursday-amp-saturday-combined",
+          "label": "Thursday & Saturday Combined"
+        }
       ]
     },
     {
@@ -4494,7 +4468,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Saturday Series A",
@@ -4523,7 +4496,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Thursday Series A",
@@ -4552,7 +4524,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Thursday Overall",
@@ -4596,7 +4567,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Summer Series",
@@ -4615,7 +4585,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Thursday Overall",
@@ -4659,7 +4628,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Saturday Series A",
@@ -4688,7 +4656,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Thursday Series A",
@@ -4717,7 +4684,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Thursday Overall",
@@ -4725,7 +4691,7 @@
           "file": "sources/2024/results/series-78.html"
         },
         {
-          "name": "Thursday &amp; Saturday Combined",
+          "name": "Thursday & Saturday Combined",
           "subPath": "thursday-amp-saturday-combined/cruisers-2-irc",
           "file": "sources/2024/results/series-84.html"
         },
@@ -4754,6 +4720,12 @@
           "subPath": "2024-saturday-series-b/cruisers-2-irc",
           "file": "sources/2024/results/series-81.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thursday-amp-saturday-combined",
+          "label": "Thursday & Saturday Combined"
+        }
       ]
     },
     {
@@ -4766,7 +4738,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Summer Series",
@@ -4785,7 +4756,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Saturday Series A",
@@ -4814,7 +4784,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Thursday Series A",
@@ -4843,7 +4812,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -4862,7 +4830,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -4911,7 +4878,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Summer Series",
@@ -4930,7 +4896,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Summer Series",
@@ -4949,7 +4914,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Thursday Overall",
@@ -4993,7 +4957,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Thursday Overall",
@@ -5037,7 +5000,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Saturday Series A",
@@ -5066,7 +5028,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Thursday Series A",
@@ -5095,7 +5056,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Saturday Series A",
@@ -5124,7 +5084,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Thursday Series A",
@@ -5153,7 +5112,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Summer Series",
@@ -5161,7 +5119,7 @@
           "file": "sources/2024/results/series-128.html"
         },
         {
-          "name": "Thursday &amp; Saturday Combined",
+          "name": "Thursday & Saturday Combined",
           "subPath": "thursday-amp-saturday-combined/dragon",
           "file": "sources/2024/results/series-132.html"
         },
@@ -5190,6 +5148,12 @@
           "subPath": "2024-thursday-series-b/dragon",
           "file": "sources/2024/results/series-131.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thursday-amp-saturday-combined",
+          "label": "Thursday & Saturday Combined"
+        }
       ]
     },
     {
@@ -5202,7 +5166,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Summer Series",
@@ -5241,7 +5204,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Tuesday Series A",
@@ -5295,7 +5257,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -5349,7 +5310,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Summer Series",
@@ -5367,7 +5327,7 @@
           "file": "sources/2024/results/series-160.html"
         },
         {
-          "name": "Thursday &amp; Saturday Combined",
+          "name": "Thursday & Saturday Combined",
           "subPath": "thursday-amp-saturday-combined/glen",
           "file": "sources/2024/results/series-162.html"
         },
@@ -5396,6 +5356,12 @@
           "subPath": "2024-saturday-series-b/glen",
           "file": "sources/2024/results/series-159.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thursday-amp-saturday-combined",
+          "label": "Thursday & Saturday Combined"
+        }
       ]
     },
     {
@@ -5408,7 +5374,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Summer Series",
@@ -5462,7 +5427,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -5516,7 +5480,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -5570,7 +5533,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Tuesday Series A",
@@ -5614,7 +5576,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -5668,7 +5629,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -5681,7 +5641,7 @@
           "file": "sources/2024/results/series-201.html"
         },
         {
-          "name": "Thursday &amp; Saturday Combined",
+          "name": "Thursday & Saturday Combined",
           "subPath": "thursday-amp-saturday-combined/ruffian-23",
           "file": "sources/2024/results/series-209.html"
         },
@@ -5715,6 +5675,12 @@
           "subPath": "2024-saturday-series-b/ruffian-23",
           "file": "sources/2024/results/series-208.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thursday-amp-saturday-combined",
+          "label": "Thursday & Saturday Combined"
+        }
       ]
     },
     {
@@ -5727,7 +5693,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -5781,7 +5746,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Summer Series",
@@ -5789,7 +5753,7 @@
           "file": "sources/2024/results/series-220.html"
         },
         {
-          "name": "Thursday &amp; Saturday Combined",
+          "name": "Thursday & Saturday Combined",
           "subPath": "thursday-amp-saturday-combined/shipman",
           "file": "sources/2024/results/series-225.html"
         },
@@ -5823,6 +5787,12 @@
           "subPath": "2024-saturday-series-b/shipman",
           "file": "sources/2024/results/series-222.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thursday-amp-saturday-combined",
+          "label": "Thursday & Saturday Combined"
+        }
       ]
     },
     {
@@ -5835,7 +5805,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -5889,7 +5858,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Summer Series",
@@ -5938,7 +5906,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "2024 Weds Series A",
@@ -5972,7 +5939,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2024-04-27",
       "source": "halsail",
-      "category": "2024",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -5991,7 +5957,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Saturday Overall",
@@ -6010,7 +5975,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Overall",
@@ -6029,7 +5993,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -6053,7 +6016,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "2025 Summer Series",
@@ -6072,7 +6034,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -6121,7 +6082,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -6150,7 +6110,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -6179,7 +6138,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "2025 Summer Series",
@@ -6198,7 +6156,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -6240,6 +6197,16 @@
           "subPath": "saturday-series-b/beneteau-31-7",
           "file": "sources/2025/results/series-25.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "2025-rayc-super-league-1",
+          "label": "2025 RAYC Super League 1"
+        },
+        {
+          "path": "2025-rayc-super-league-2",
+          "label": "2025 RAYC Super League 2"
+        }
       ]
     },
     {
@@ -6252,7 +6219,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "2025 Summer Series",
@@ -6271,7 +6237,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "2025 Summer Series",
@@ -6290,7 +6255,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -6319,7 +6283,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -6348,7 +6311,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -6390,6 +6352,16 @@
           "subPath": "saturday-series-b/cruisers-0-irc",
           "file": "sources/2025/results/series-41.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "2025-rayc-super-league-1",
+          "label": "2025 RAYC Super League 1"
+        },
+        {
+          "path": "2025-rayc-super-league-2",
+          "label": "2025 RAYC Super League 2"
+        }
       ]
     },
     {
@@ -6402,7 +6374,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "2025 Summer Series",
@@ -6421,7 +6392,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Overall Shadow",
@@ -6440,7 +6410,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -6453,7 +6422,7 @@
           "file": "sources/2025/results/series-47.html"
         },
         {
-          "name": "Thursday &amp; Saturday Combined",
+          "name": "Thursday & Saturday Combined",
           "subPath": "thursday-amp-saturday-combined/cruisers-1-j109",
           "file": "sources/2025/results/series-52.html"
         },
@@ -6477,6 +6446,12 @@
           "subPath": "saturday-series-b/j-109",
           "file": "sources/2025/results/series-51.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thursday-amp-saturday-combined",
+          "label": "Thursday & Saturday Combined"
+        }
       ]
     },
     {
@@ -6489,7 +6464,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -6518,7 +6492,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -6547,7 +6520,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -6589,6 +6561,16 @@
           "subPath": "saturday-series-b/cruisers-1-irc",
           "file": "sources/2025/results/series-64.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "2025-rayc-super-league-1",
+          "label": "2025 RAYC Super League 1"
+        },
+        {
+          "path": "2025-rayc-super-league-2",
+          "label": "2025 RAYC Super League 2"
+        }
       ]
     },
     {
@@ -6601,7 +6583,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "2025 Summer Series",
@@ -6620,7 +6601,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Overall Shadow",
@@ -6639,7 +6619,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -6683,7 +6662,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -6712,7 +6690,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -6741,7 +6718,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -6749,7 +6725,7 @@
           "file": "sources/2025/results/series-87.html"
         },
         {
-          "name": "Thursday &amp; Saturday Combined",
+          "name": "Thursday & Saturday Combined",
           "subPath": "thursday-amp-saturday-combined/cruisers-2-irc",
           "file": "sources/2025/results/series-89.html"
         },
@@ -6788,6 +6764,20 @@
           "subPath": "saturday-series-b/cruisers-2-irc",
           "file": "sources/2025/results/series-86.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thursday-amp-saturday-combined",
+          "label": "Thursday & Saturday Combined"
+        },
+        {
+          "path": "2025-rayc-super-league-1",
+          "label": "2025 RAYC Super League 1"
+        },
+        {
+          "path": "2025-rayc-super-league-2",
+          "label": "2025 RAYC Super League 2"
+        }
       ]
     },
     {
@@ -6800,7 +6790,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "2025 Summer Series",
@@ -6819,7 +6808,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Saturday Series A",
@@ -6848,7 +6836,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -6877,7 +6864,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -6896,7 +6882,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -6945,7 +6930,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "2025 Summer Series",
@@ -6964,7 +6948,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "2025 Summer Series",
@@ -6983,7 +6966,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -7027,7 +7009,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -7071,7 +7052,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Saturday Overall",
@@ -7093,6 +7073,12 @@
           "subPath": "saturday-series-b/cruisers-5a-echo",
           "file": "sources/2025/results/series-122.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "2025-rayc-super-league-1",
+          "label": "2025 RAYC Super League 1"
+        }
       ]
     },
     {
@@ -7105,7 +7091,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -7134,7 +7119,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Saturday Overall",
@@ -7156,6 +7140,12 @@
           "subPath": "saturday-series-b/cruisers-5b-echo",
           "file": "sources/2025/results/series-129.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "2025-rayc-super-league-2",
+          "label": "2025 RAYC Super League 2"
+        }
       ]
     },
     {
@@ -7168,7 +7158,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Thursday Series A",
@@ -7197,7 +7186,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "2025 Summer Series",
@@ -7210,7 +7198,7 @@
           "file": "sources/2025/results/series-136.html"
         },
         {
-          "name": "Thursday &amp; Saturday Combined",
+          "name": "Thursday & Saturday Combined",
           "subPath": "thursday-amp-saturday-combined/dragon",
           "file": "sources/2025/results/series-140.html"
         },
@@ -7239,6 +7227,12 @@
           "subPath": "saturday-series-b/dragon",
           "file": "sources/2025/results/series-137.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thursday-amp-saturday-combined",
+          "label": "Thursday & Saturday Combined"
+        }
       ]
     },
     {
@@ -7251,7 +7245,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "2025 Summer Series",
@@ -7290,7 +7283,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -7339,7 +7331,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -7393,7 +7384,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -7442,7 +7432,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "2025 Summer Series",
@@ -7496,7 +7485,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Tuesday Series A",
@@ -7550,7 +7538,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -7604,7 +7591,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Tuesday Series A",
@@ -7658,7 +7644,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Tuesday Series A",
@@ -7712,7 +7697,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Tuesday Series A",
@@ -7766,7 +7750,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -7820,7 +7803,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "2025 Summer Series",
@@ -7874,7 +7856,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "2025 Summer Series",
@@ -7882,7 +7863,7 @@
           "file": "sources/2025/results/series-234.html"
         },
         {
-          "name": "Thursday &amp; Saturday Combined",
+          "name": "Thursday & Saturday Combined",
           "subPath": "thursday-amp-saturday-combined/shipman",
           "file": "sources/2025/results/series-239.html"
         },
@@ -7916,6 +7897,12 @@
           "subPath": "saturday-series-b/shipman",
           "file": "sources/2025/results/series-238.html"
         }
+      ],
+      "folders": [
+        {
+          "path": "thursday-amp-saturday-combined",
+          "label": "Thursday & Saturday Combined"
+        }
       ]
     },
     {
@@ -7928,7 +7915,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "Tuesday Overall",
@@ -7982,7 +7968,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "2025 Series A",
@@ -8016,7 +8001,6 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2025-04-27",
       "source": "halsail",
-      "category": "2025",
       "fleets": [
         {
           "name": "2025 Summer Series",

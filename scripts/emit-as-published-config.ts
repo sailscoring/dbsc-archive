@@ -146,8 +146,33 @@ interface ConfigSeries {
   venueUrl: string;
   venueLogoUrl: string;
   source: 'halsail';
-  category: string;
   fleets: ConfigFleet[];
+  /** Pinned display labels for the sub-series folders (app ADR-011), where
+   *  title-casing the URL segment would mangle the HalSail name. */
+  folders?: Array<{ path: string; label: string }>;
+}
+
+/** The capture stores HalSail names HTML-entity-escaped (the fetch never
+ *  decodes); decode for every *display* string. Structural uses — keys, ids,
+ *  derived sub-paths, pin joins — stay raw: they were minted from the escaped
+ *  form and must not move. */
+function decodeEntities(name: string): string {
+  return name
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&nbsp;/g, ' ');
+}
+
+/** The app's derived folder label (humanizeSlug): title-cased words. */
+function humanizeSegment(segment: string): string {
+  return segment
+    .split('-')
+    .filter(Boolean)
+    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+    .join(' ');
 }
 
 function run(): number {
@@ -161,6 +186,10 @@ function run(): number {
   let pinned = 0;
   let derived = 0;
 
+  // The folder-label authority: each (year, first segment) maps to exactly
+  // one HalSail sub-series name across the corpus; collected while building
+  // fleets so each series can pin the labels derivation would mangle.
+  const folderNames = new Map<string, string>();
   const series: ConfigSeries[] = [];
   for (const year of years) {
     let catalog: Catalog;
@@ -197,8 +226,18 @@ function run(): number {
         const base = subPath;
         while (usedSubPaths.has(subPath)) subPath = `${base}-${n++}`;
         usedSubPaths.add(subPath);
+        const label = decodeEntities(s.name);
+        const segment = subPath.split('/')[0];
+        const known = folderNames.get(`${year}|${segment}`);
+        if (known === undefined) {
+          folderNames.set(`${year}|${segment}`, label);
+        } else if (known !== label) {
+          console.error(
+            `  ! folder ${year}/${segment}: names disagree (${JSON.stringify(known)} vs ${JSON.stringify(label)}) — keeping the first`,
+          );
+        }
         return {
-          name: s.name,
+          name: label,
           subPath,
           file: join(sourcesDir, year, s.resultsPath),
         };
@@ -208,8 +247,10 @@ function run(): number {
         key,
         id: uuidv5(`${REPO_KEY}/series/${key}`),
         // One shared slug per season year: /p/dbsc/{year}/{sub-series}/{class}.
+        // Seasons derive from the year slug (app ADR-011), so no category
+        // filing and no season pin.
         publishedSlug: year,
-        name: `${cls.name} — ${catalog.name}`,
+        name: decodeEntities(`${cls.name} — ${catalog.name}`),
         venue: 'Dublin Bay',
         venueUrl: 'https://www.dbsc.org',
         venueLogoUrl: 'https://logos.sailscoring.ie/dbsc.png',
@@ -217,8 +258,6 @@ function run(): number {
         // season starts, and the year is what the app's grouping reads.
         startDate: `${year}-04-27`,
         source: 'halsail',
-        // Initial in-app filing: one category per season year.
-        category: year,
         fleets,
       });
     }
@@ -250,6 +289,21 @@ function run(): number {
     }
     console.error(`${unclaimed.length} original pages unclaimed — refusing to emit`);
     return 1;
+  }
+
+  // Folder labels (app ADR-011): pin the HalSail name on each sub-series
+  // folder wherever the app's derived label (title-cased segment words)
+  // would mangle it — '&' lost to 'amp', lowercase 'and', acronyms,
+  // punctuation. Every series publishing into a folder asserts the same
+  // label (pins are re-asserted last-writer-wins per ingest).
+  for (const s of series) {
+    const segments = [...new Set(s.fleets.map((f) => f.subPath.split('/')[0]))];
+    const folders = segments.flatMap((segment) => {
+      const label = folderNames.get(`${s.publishedSlug}|${segment}`);
+      if (!label || humanizeSegment(segment) === label) return [];
+      return [{ path: segment, label }];
+    });
+    if (folders.length > 0) s.folders = folders;
   }
 
   const config = {
