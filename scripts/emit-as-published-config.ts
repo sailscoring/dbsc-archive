@@ -250,7 +250,10 @@ function run(): number {
         // Seasons derive from the year slug (app ADR-011), so no category
         // filing and no season pin.
         publishedSlug: year,
-        name: decodeEntities(`${cls.name} — ${catalog.name}`),
+        // Class + year, the HYC naming shape: the workspace says DBSC, the
+        // season says which summer — repeating the catalog title on all ~56
+        // series per year just walls every listing with the same suffix.
+        name: decodeEntities(`${cls.name} ${year}`),
         venue: 'Dublin Bay',
         venueUrl: 'https://www.dbsc.org',
         venueLogoUrl: 'https://logos.sailscoring.ie/dbsc.png',
