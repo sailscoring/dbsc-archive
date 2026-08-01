@@ -146,6 +146,9 @@ interface ConfigSeries {
   venueUrl: string;
   venueLogoUrl: string;
   source: 'halsail';
+  /** Publish this event's fleets as race results alone (app #347) — a one-off
+   *  event, not a series. Curated in as-published-race-results.json. */
+  detail?: 'races';
   fleets: ConfigFleet[];
   /** Pinned display labels for the sub-series folders (app ADR-011), where
    *  title-casing the URL segment would mangle the HalSail name. */
@@ -175,8 +178,24 @@ function humanizeSegment(segment: string): string {
     .join(' ');
 }
 
+/** Events that publish as a race result rather than a series table (app
+ *  #347) — a one-off event, where a standings table would be one race
+ *  column, a total equal to that race's score, and meaningless discards.
+ *
+ *  Curated by hand, never derived from the race count: a DBSC series whose
+ *  capture holds one race is a curtailed series, and keeps its standings. */
+function loadRaceResults(): Record<string, string> {
+  try {
+    return JSON.parse(readFileSync('as-published-race-results.json', 'utf8'));
+  } catch {
+    return {};
+  }
+}
+
 function run(): number {
   const sourcesDir = 'sources';
+  const raceResults = loadRaceResults();
+  const raceResultKeys = new Set<string>();
   const years = readdirSync(sourcesDir)
     .filter((d) => /^\d{4}$/.test(d))
     .sort();
@@ -261,8 +280,10 @@ function run(): number {
         // season starts, and the year is what the app's grouping reads.
         startDate: `${year}-04-27`,
         source: 'halsail',
+        ...(raceResults[key] ? { detail: 'races' as const } : {}),
         fleets,
       });
+      if (raceResults[key]) raceResultKeys.add(key);
     }
   }
 
@@ -319,8 +340,12 @@ function run(): number {
     `${JSON.stringify(config, null, 2)}\n`,
   );
   console.log(
-    `as-published.config.json: ${series.length} series across ${years.join(', ')}`,
+    `as-published.config.json: ${series.length} series across ${years.join(', ')}` +
+      ` (${raceResultKeys.size} single-race events)`,
   );
+  for (const k of Object.keys(raceResults)) {
+    if (!raceResultKeys.has(k)) console.error(`  ! stale race-results entry (no such series): ${k}`);
+  }
   return 0;
 }
 

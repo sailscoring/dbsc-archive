@@ -1797,6 +1797,7 @@
       "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
       "startDate": "2022-04-27",
       "source": "halsail",
+      "detail": "races",
       "fleets": [
         {
           "name": "Sat 3 Sep",
