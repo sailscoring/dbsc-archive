@@ -1,13 +1,68 @@
-# Questions for DBSC
+# Clarifications
 
-Open questions about how DBSC's published HalSail results were modelled that we
-**can't resolve from the data alone**. DBSC has offered to help. Each answer lets
-us reproduce the affected results exactly and informs the general reconstruction.
+Judgement calls made about DBSC's published results, what each rests on,
+and the questions put to DBSC.
 
-Add to this list whenever the reconstruction hits a divergence that comes down to
-a HalSail/scoring decision rather than a bug on our side.
+## As published
 
-## The mechanism behind all of these: per-class tandem series (DBSC, Jun 2026)
+### A. How the pages are grouped into series
+
+One series per HalSail class and season, with a page for each HalSail series
+the class is scored in. A class whose name carries a day, such as `Cruisers 3
+Echo (Thu)`, is a series of its own, separate from the same boats' other
+days: that is how DBSC sets up its ECHO classes, whose handicaps restart each
+day.
+
+*Verified*: HalSail's own class→series catalog, captured each season.
+
+### B. The SB20 Pre-Worlds publish as a race result (2022)
+
+`SB20 Pre-Worlds` (2022) is one race, published as a race result rather than
+as a one-race standings table (`as-published-race-results.json`). A DBSC
+series whose capture holds a single race is otherwise treated as a curtailed
+series and keeps its standings.
+
+*Inferred*: that the Pre-Worlds was a one-off event, from its name and its
+single race.
+
+### C. Cruisers 1 - J109 has two "Thursday Series A" pages (2026)
+
+HalSail lists two series named `Thursday Series A` for `Cruisers 1 - J109`,
+and both pages carry that title. The first (HalSail series 98923) has the
+Thursday races from 23 April to 18 June; the second (98924) has those from 2
+July to 20 August. The class has no `Thursday Series B` page, though every
+other Thursday class has one, covering the same weeks. The second page is
+published as `Thursday Series B`, at
+`/p/dbsc/2026/thursday-series-b/cruisers-1-j109`.
+
+*Verified*: the two pages' titles and race dates, and the other classes'
+Series B.
+*Inferred*: that the second page is Series B under the wrong name.
+*Question for DBSC*: was it meant to be Thursday Series B?
+
+### D. Flying Fifteen's Tuesday Overall has no page (2026)
+
+HalSail files `Flying Fifteen, Tuesday Overall` (series 95509) among the
+series with results, but the page carries only the Tuesday race schedule, 28
+April to 25 August, with no results in any race. No Flying Fifteen result was
+published there, so it has no page. The emitter leaves out any page like it
+and says so.
+
+*Verified*: the captured page.
+
+## From the reconstruction (June–July 2026)
+
+Until the as-published ingest, this repo rebuilt DBSC's seasons and
+re-scored them with Sail Scoring's engine (see README, "History"). Where a
+rebuilt table differed from DBSC's and the cause was a decision on DBSC's
+side rather than a bug on ours, the question went to DBSC. Nothing
+published here depends on these any more; they are kept as a record of how
+DBSC scores its season, for anyone scoring it in Sail Scoring. Where they
+say Sail Scoring cannot represent something, that was true in June 2026:
+sub-series scoped to fleets, with per-fleet race exclusions, have since
+covered questions 1–5. The `sailscoring` issue numbers are in the app repo.
+
+### The mechanism behind all of these: per-class tandem series (DBSC, Jun 2026)
 
 In HalSail, DBSC runs a **tandem series per class/fleet**, and each tandem has
 **explicit, per-class control over which races it includes**. The results manager
@@ -30,7 +85,7 @@ land in.
 
 ---
 
-## 1. Single-competitor races — ✅ ANSWERED: manual SI enforcement (2025)
+### 1. Single-competitor races — ✅ ANSWERED: manual SI enforcement (2025)
 
 **Answer (Jun 2026).** It is **100% manual enforcement of a DBSC Sailing
 Instructions clause** by the results manager — a per-heat human decision, *not* an
@@ -64,7 +119,7 @@ sub-fleets over-score the single-boat days (they count them as DNCs), and Cruise
 
 ---
 
-## 2. Sigma 33 one-design — series ends 14 Aug (2025)
+### 2. Sigma 33 one-design — series ends 14 Aug (2025)
 
 Separate from the single-competitor exclusion above (question 1), the **Sigma 33**
 one-design table simply **stops at 14 Aug**, even though all three boats keep
@@ -79,7 +134,7 @@ was deliberate is unclear and not material.
 
 ---
 
-## 3. Cruisers 3 ECHO — an abandoned race kept in Series A but dropped from Overall (2025)
+### 3. Cruisers 3 ECHO — an abandoned race kept in Series A but dropped from Overall (2025)
 
 On **05 Jun**, the Cruisers 3 race was effectively **abandoned** — all ten boats
 are `RET` / `TLE` / `DNC`, **nobody finished**:
@@ -101,7 +156,7 @@ intent is unclear and not material; the two tandems just carry different race se
 
 ---
 
-## 4. One-design classes split the same calendar into Series A/B differently (2025)
+### 4. One-design classes split the same calendar into Series A/B differently (2025)
 
 On the one-design days (Saturday, Tuesday), each class keeps its **own** Series A
 / Series B boundary, because the sparse classes (ILCA, IDRA, Melges, …) sail only
@@ -134,7 +189,7 @@ the overview's implication). See the Saturday/Tuesday one-design groups.
 
 ---
 
-## 5. Single-competitor heats — Thursday excludes, Saturday keeps — ✅ ANSWERED (2025)
+### 5. Single-competitor heats — Thursday excludes, Saturday keeps — ✅ ANSWERED (2025)
 
 **Answer (Jun 2026).** Same resolution as question 1: the exclusion is **manual SI
 enforcement**, so the Thursday-vs-Saturday difference for the *same* fleet is just

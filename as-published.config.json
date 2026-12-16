@@ -8009,6 +8009,1693 @@
           "file": "sources/2025/results/series-252.html"
         }
       ]
+    },
+    {
+      "key": "dbsc-2026-beneteau-211-echo-sat",
+      "id": "46a1af60-ad7f-5be9-a1db-ab964e064de4",
+      "publishedSlug": "2026",
+      "name": "Beneteau 211 Echo (Sat) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/beneteau-211-echo-sat",
+          "file": "sources/2026/results/series-95479.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/beneteau-211-echo-sat",
+          "file": "sources/2026/results/series-98895.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/beneteau-211-echo-sat",
+          "file": "sources/2026/results/series-98896.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-beneteau-211-echo-thu",
+      "id": "d796c804-bf72-5d09-a5ae-4b8105c247cb",
+      "publishedSlug": "2026",
+      "name": "Beneteau 211 Echo (Thu) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/beneteau-211-echo-thu",
+          "file": "sources/2026/results/series-95480.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/beneteau-211-echo-thu",
+          "file": "sources/2026/results/series-98899.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/beneteau-211-echo-thu",
+          "file": "sources/2026/results/series-98900.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-beneteau-211-echo-tue",
+      "id": "3fb89018-64a5-56d3-9203-3ebbb6334f34",
+      "publishedSlug": "2026",
+      "name": "Beneteau 211 Echo (Tue) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Tuesday Overall",
+          "subPath": "tuesday-overall/beneteau-211-echo-tue",
+          "file": "sources/2026/results/series-95481.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-beneteau-211-scratch",
+      "id": "f6c80b36-cead-59fe-ba66-c9f0af239bd8",
+      "publishedSlug": "2026",
+      "name": "Beneteau 211 Scratch 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/beneteau-211-scratch",
+          "file": "sources/2026/results/series-95477.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/beneteau-211-scratch",
+          "file": "sources/2026/results/series-98903.html"
+        },
+        {
+          "name": "Combined Thursday & Saturday",
+          "subPath": "combined-thursday-saturday/beneteau-211-scratch",
+          "file": "sources/2026/results/series-99251.html"
+        },
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/beneteau-211-scratch",
+          "file": "sources/2026/results/series-95476.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/beneteau-211-scratch",
+          "file": "sources/2026/results/series-98901.html"
+        },
+        {
+          "name": "Tuesday Overall",
+          "subPath": "tuesday-overall/beneteau-211-scratch",
+          "file": "sources/2026/results/series-95478.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/beneteau-211-scratch",
+          "file": "sources/2026/results/series-98904.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/beneteau-211-scratch",
+          "file": "sources/2026/results/series-98902.html"
+        }
+      ],
+      "folders": [
+        {
+          "path": "combined-thursday-saturday",
+          "label": "Combined Thursday & Saturday"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-beneteau-31-7-echo-sat",
+      "id": "7ae1aa95-c57d-5be8-aee4-e622f187462b",
+      "publishedSlug": "2026",
+      "name": "Beneteau 31.7 Echo (Sat) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/beneteau-31-7-echo-sat",
+          "file": "sources/2026/results/series-95470.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/beneteau-31-7-echo-sat",
+          "file": "sources/2026/results/series-98905.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/beneteau-31-7-echo-sat",
+          "file": "sources/2026/results/series-98906.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-beneteau-31-7-echo-thu",
+      "id": "515f2342-be9c-5c82-b551-e3a1f6c7ac9a",
+      "publishedSlug": "2026",
+      "name": "Beneteau 31.7 Echo (Thu) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/beneteau-31-7-echo-thu",
+          "file": "sources/2026/results/series-95471.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/beneteau-31-7-echo-thu",
+          "file": "sources/2026/results/series-98907.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/beneteau-31-7-echo-thu",
+          "file": "sources/2026/results/series-98908.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-beneteau-31-7-scratch",
+      "id": "2850700d-469e-5e62-a837-d056a285dbb5",
+      "publishedSlug": "2026",
+      "name": "Beneteau 31.7 Scratch 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/beneteau-31-7-scratch",
+          "file": "sources/2026/results/series-95469.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/beneteau-31-7-scratch",
+          "file": "sources/2026/results/series-98910.html"
+        },
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/beneteau-31-7-scratch",
+          "file": "sources/2026/results/series-95468.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/beneteau-31-7-scratch",
+          "file": "sources/2026/results/series-98911.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/beneteau-31-7-scratch",
+          "file": "sources/2026/results/series-98909.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/beneteau-31-7-scratch",
+          "file": "sources/2026/results/series-98912.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-combined-cruisers-tue",
+      "id": "615bb637-8386-5a57-8065-bac0786b6f2b",
+      "publishedSlug": "2026",
+      "name": "Combined Cruisers (Tue) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "2026 Summer Series",
+          "subPath": "2026-summer-series/combined-cruisers-tue",
+          "file": "sources/2026/results/series-95502.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-0-echo-sat",
+      "id": "7f93117b-2591-5d1d-ad63-7fe387ffb32e",
+      "publishedSlug": "2026",
+      "name": "Cruisers 0 Echo (Sat) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/cruisers-0-echo-sat",
+          "file": "sources/2026/results/series-95444.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/cruisers-0-echo-sat",
+          "file": "sources/2026/results/series-98913.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/cruisers-0-echo-sat",
+          "file": "sources/2026/results/series-98914.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-0-echo-thu",
+      "id": "44ac42d2-d295-590f-a2d0-a167d02b194f",
+      "publishedSlug": "2026",
+      "name": "Cruisers 0 Echo (Thu) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/cruisers-0-echo-thu",
+          "file": "sources/2026/results/series-95445.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/cruisers-0-echo-thu",
+          "file": "sources/2026/results/series-98915.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/cruisers-0-echo-thu",
+          "file": "sources/2026/results/series-98916.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-0-irc",
+      "id": "f148024e-3929-51cd-9c0e-ec5927a24b3d",
+      "publishedSlug": "2026",
+      "name": "Cruisers 0 IRC 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/cruisers-0-irc",
+          "file": "sources/2026/results/series-95446.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/cruisers-0-irc",
+          "file": "sources/2026/results/series-98918.html"
+        },
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/cruisers-0-irc",
+          "file": "sources/2026/results/series-95443.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/cruisers-0-irc",
+          "file": "sources/2026/results/series-98919.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/cruisers-0-irc",
+          "file": "sources/2026/results/series-98917.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/cruisers-0-irc",
+          "file": "sources/2026/results/series-98920.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-1-j109",
+      "id": "cfe6dcec-9abd-58eb-979f-85552ce6e7a9",
+      "publishedSlug": "2026",
+      "name": "Cruisers 1 - J109 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/cruisers-1-j109",
+          "file": "sources/2026/results/series-95454.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/cruisers-1-j109",
+          "file": "sources/2026/results/series-98923.html"
+        },
+        {
+          "name": "Combined Thursday & Saturday",
+          "subPath": "combined-thursday-saturday/cruisers-1-j109",
+          "file": "sources/2026/results/series-99249.html"
+        },
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/cruisers-1-j109",
+          "file": "sources/2026/results/series-95453.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/cruisers-1-j109",
+          "file": "sources/2026/results/series-98921.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/cruisers-1-j109",
+          "file": "sources/2026/results/series-98924.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/cruisers-1-j109",
+          "file": "sources/2026/results/series-98922.html"
+        }
+      ],
+      "folders": [
+        {
+          "path": "combined-thursday-saturday",
+          "label": "Combined Thursday & Saturday"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-1-echo-sat",
+      "id": "6a1bbbc6-50d6-5049-bd10-9ebd4b4dc84e",
+      "publishedSlug": "2026",
+      "name": "Cruisers 1 Echo (Sat) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/cruisers-1-echo-sat",
+          "file": "sources/2026/results/series-95451.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/cruisers-1-echo-sat",
+          "file": "sources/2026/results/series-98925.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/cruisers-1-echo-sat",
+          "file": "sources/2026/results/series-98926.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-1-echo-thu",
+      "id": "46c384fe-fc1d-5626-b9d1-299c591b1143",
+      "publishedSlug": "2026",
+      "name": "Cruisers 1 Echo (Thu) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/cruisers-1-echo-thu",
+          "file": "sources/2026/results/series-95452.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/cruisers-1-echo-thu",
+          "file": "sources/2026/results/series-98927.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/cruisers-1-echo-thu",
+          "file": "sources/2026/results/series-98928.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-1-irc",
+      "id": "e16a6e94-fc34-53e4-9114-7001704201f8",
+      "publishedSlug": "2026",
+      "name": "Cruisers 1 IRC 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/cruisers-1-irc",
+          "file": "sources/2026/results/series-95450.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/cruisers-1-irc",
+          "file": "sources/2026/results/series-98930.html"
+        },
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/cruisers-1-irc",
+          "file": "sources/2026/results/series-95449.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/cruisers-1-irc",
+          "file": "sources/2026/results/series-98931.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/cruisers-1-irc",
+          "file": "sources/2026/results/series-98929.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/cruisers-1-irc",
+          "file": "sources/2026/results/series-98932.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-2-sigma33",
+      "id": "6b0286ab-e91b-59dd-8926-f70e02ebe27b",
+      "publishedSlug": "2026",
+      "name": "Cruisers 2 - Sigma33 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/cruisers-2-sigma33",
+          "file": "sources/2026/results/series-95462.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/cruisers-2-sigma33",
+          "file": "sources/2026/results/series-98941.html"
+        },
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/cruisers-2-sigma33",
+          "file": "sources/2026/results/series-95461.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/cruisers-2-sigma33",
+          "file": "sources/2026/results/series-98939.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/cruisers-2-sigma33",
+          "file": "sources/2026/results/series-98942.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/cruisers-2-sigma33",
+          "file": "sources/2026/results/series-98940.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-2-echo-sat",
+      "id": "4b32a33f-ce7f-56d9-b9fc-3fe2810b9ff9",
+      "publishedSlug": "2026",
+      "name": "Cruisers 2 Echo (Sat) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/cruisers-2-echo-sat",
+          "file": "sources/2026/results/series-95459.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/cruisers-2-echo-sat",
+          "file": "sources/2026/results/series-98936.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/cruisers-2-echo-sat",
+          "file": "sources/2026/results/series-98935.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-2-echo-thu",
+      "id": "ffad5c85-9324-589d-b383-d91c97aef327",
+      "publishedSlug": "2026",
+      "name": "Cruisers 2 Echo (Thu) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/cruisers-2-echo-thu",
+          "file": "sources/2026/results/series-95460.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/cruisers-2-echo-thu",
+          "file": "sources/2026/results/series-98937.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/cruisers-2-echo-thu",
+          "file": "sources/2026/results/series-98938.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-2-irc",
+      "id": "bfdb82cc-9afc-555b-bcc7-e1bbbf612cb7",
+      "publishedSlug": "2026",
+      "name": "Cruisers 2 IRC 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/cruisers-2-irc",
+          "file": "sources/2026/results/series-95458.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/cruisers-2-irc",
+          "file": "sources/2026/results/series-99246.html"
+        },
+        {
+          "name": "Combined Thursday & Saturday",
+          "subPath": "combined-thursday-saturday/cruisers-2-irc",
+          "file": "sources/2026/results/series-99250.html"
+        },
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/cruisers-2-irc",
+          "file": "sources/2026/results/series-95457.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/cruisers-2-irc",
+          "file": "sources/2026/results/series-98933.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/cruisers-2-irc",
+          "file": "sources/2026/results/series-99248.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/cruisers-2-irc",
+          "file": "sources/2026/results/series-98934.html"
+        }
+      ],
+      "folders": [
+        {
+          "path": "combined-thursday-saturday",
+          "label": "Combined Thursday & Saturday"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-3-echo-sat",
+      "id": "dd197ae4-3542-58c7-bf05-e50cda3254bb",
+      "publishedSlug": "2026",
+      "name": "Cruisers 3 Echo (Sat) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/cruisers-3-echo-sat",
+          "file": "sources/2026/results/series-95465.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/cruisers-3-echo-sat",
+          "file": "sources/2026/results/series-98943.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/cruisers-3-echo-sat",
+          "file": "sources/2026/results/series-98944.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-3-echo-thu",
+      "id": "b49b9383-2ef6-5f1e-8093-b57bb01b12aa",
+      "publishedSlug": "2026",
+      "name": "Cruisers 3 Echo (Thu) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/cruisers-3-echo-thu",
+          "file": "sources/2026/results/series-95466.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/cruisers-3-echo-thu",
+          "file": "sources/2026/results/series-98945.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/cruisers-3-echo-thu",
+          "file": "sources/2026/results/series-98946.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-3-echo-tue",
+      "id": "f7da759f-372c-5b79-98aa-163bd9e7e186",
+      "publishedSlug": "2026",
+      "name": "Cruisers 3 Echo (Tue) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Tuesday Overall",
+          "subPath": "tuesday-overall/cruisers-3-echo-tue",
+          "file": "sources/2026/results/series-95467.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-4-5a-ns-vprs",
+      "id": "bba2f509-b4ad-5cf5-aec7-56b00d0c1eef",
+      "publishedSlug": "2026",
+      "name": "Cruisers 4-5A NS VPRS 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/cruisers-4-5a-ns-vprs",
+          "file": "sources/2026/results/series-95884.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/cruisers-4-5a-ns-vprs",
+          "file": "sources/2026/results/series-99240.html"
+        },
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/cruisers-4-5a-ns-vprs",
+          "file": "sources/2026/results/series-95883.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/cruisers-4-5a-ns-vprs",
+          "file": "sources/2026/results/series-99238.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/cruisers-4-5a-ns-vprs",
+          "file": "sources/2026/results/series-99241.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/cruisers-4-5a-ns-vprs",
+          "file": "sources/2026/results/series-99239.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-4-5b-ns-vprs",
+      "id": "b6069452-6b00-5c72-a8c1-1a76729b875a",
+      "publishedSlug": "2026",
+      "name": "Cruisers 4-5B NS VPRS 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/cruisers-4-5b-ns-vprs",
+          "file": "sources/2026/results/series-95886.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/cruisers-4-5b-ns-vprs",
+          "file": "sources/2026/results/series-99244.html"
+        },
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/cruisers-4-5b-ns-vprs",
+          "file": "sources/2026/results/series-95885.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/cruisers-4-5b-ns-vprs",
+          "file": "sources/2026/results/series-99242.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/cruisers-4-5b-ns-vprs",
+          "file": "sources/2026/results/series-99245.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/cruisers-4-5b-ns-vprs",
+          "file": "sources/2026/results/series-99243.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-5a-echo-sat",
+      "id": "c520b9ab-d87f-5435-a3ab-6552833b2e14",
+      "publishedSlug": "2026",
+      "name": "Cruisers 5A Echo (Sat) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/cruisers-5a-echo-sat",
+          "file": "sources/2026/results/series-95472.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/cruisers-5a-echo-sat",
+          "file": "sources/2026/results/series-99230.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/cruisers-5a-echo-sat",
+          "file": "sources/2026/results/series-99231.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-5a-echo-thu",
+      "id": "98f76441-bd27-5e7e-ae1a-ed0acd115240",
+      "publishedSlug": "2026",
+      "name": "Cruisers 5A Echo (Thu) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/cruisers-5a-echo-thu",
+          "file": "sources/2026/results/series-95473.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/cruisers-5a-echo-thu",
+          "file": "sources/2026/results/series-99232.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/cruisers-5a-echo-thu",
+          "file": "sources/2026/results/series-99233.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-5b-echo-sat",
+      "id": "571193dc-a120-56e9-b676-5e13230a7022",
+      "publishedSlug": "2026",
+      "name": "Cruisers 5B Echo (Sat) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/cruisers-5b-echo-sat",
+          "file": "sources/2026/results/series-95474.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/cruisers-5b-echo-sat",
+          "file": "sources/2026/results/series-99234.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/cruisers-5b-echo-sat",
+          "file": "sources/2026/results/series-99235.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-cruisers-5b-echo-thu",
+      "id": "1924cb0d-1aff-5a04-9238-e2b4b8bd5ac6",
+      "publishedSlug": "2026",
+      "name": "Cruisers 5B Echo (Thu) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/cruisers-5b-echo-thu",
+          "file": "sources/2026/results/series-95475.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/cruisers-5b-echo-thu",
+          "file": "sources/2026/results/series-99236.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/cruisers-5b-echo-thu",
+          "file": "sources/2026/results/series-99237.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-dragon",
+      "id": "4e06ad05-072f-51f8-a2de-15373e384dec",
+      "publishedSlug": "2026",
+      "name": "Dragon 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/dragon",
+          "file": "sources/2026/results/series-95482.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/dragon",
+          "file": "sources/2026/results/series-99171.html"
+        },
+        {
+          "name": "Combined Thursday & Saturday",
+          "subPath": "combined-thursday-saturday/dragon",
+          "file": "sources/2026/results/series-99252.html"
+        },
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/dragon",
+          "file": "sources/2026/results/series-95483.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/dragon",
+          "file": "sources/2026/results/series-99173.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/dragon",
+          "file": "sources/2026/results/series-99175.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/dragon",
+          "file": "sources/2026/results/series-99172.html"
+        }
+      ],
+      "folders": [
+        {
+          "path": "combined-thursday-saturday",
+          "label": "Combined Thursday & Saturday"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-dublin-bay-21",
+      "id": "bc66e823-4911-5273-91ed-3c02f060e37d",
+      "publishedSlug": "2026",
+      "name": "Dublin Bay 21 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/dublin-bay-21",
+          "file": "sources/2026/results/series-95511.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/dublin-bay-21",
+          "file": "sources/2026/results/series-99176.html"
+        },
+        {
+          "name": "Tuesday Overall",
+          "subPath": "tuesday-overall/dublin-bay-21",
+          "file": "sources/2026/results/series-95517.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/dublin-bay-21",
+          "file": "sources/2026/results/series-99177.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-fireball",
+      "id": "b9adf04e-59b4-5ffb-a2f2-5427faebe82f",
+      "publishedSlug": "2026",
+      "name": "Fireball 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/fireball",
+          "file": "sources/2026/results/series-95587.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/fireball",
+          "file": "sources/2026/results/series-99178.html"
+        },
+        {
+          "name": "Tuesday Overall",
+          "subPath": "tuesday-overall/fireball",
+          "file": "sources/2026/results/series-95586.html"
+        },
+        {
+          "name": "Tuesday Series A",
+          "subPath": "tuesday-series-a/fireball",
+          "file": "sources/2026/results/series-99180.html"
+        },
+        {
+          "name": "Tuesday Series B",
+          "subPath": "tuesday-series-b/fireball",
+          "file": "sources/2026/results/series-99181.html"
+        },
+        {
+          "name": "Tuesday Series C",
+          "subPath": "tuesday-series-c/fireball",
+          "file": "sources/2026/results/series-99182.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/fireball",
+          "file": "sources/2026/results/series-99179.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-flying-fifteen",
+      "id": "85413417-39aa-5a1b-9a31-6d5a6ec16938",
+      "publishedSlug": "2026",
+      "name": "Flying Fifteen 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/flying-fifteen",
+          "file": "sources/2026/results/series-95486.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/flying-fifteen",
+          "file": "sources/2026/results/series-99183.html"
+        },
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/flying-fifteen",
+          "file": "sources/2026/results/series-95485.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/flying-fifteen",
+          "file": "sources/2026/results/series-99185.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/flying-fifteen",
+          "file": "sources/2026/results/series-99184.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/flying-fifteen",
+          "file": "sources/2026/results/series-99186.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-glen",
+      "id": "80a05a6e-c905-5f35-bac2-3b816d035243",
+      "publishedSlug": "2026",
+      "name": "Glen 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/glen",
+          "file": "sources/2026/results/series-95500.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/glen",
+          "file": "sources/2026/results/series-99189.html"
+        },
+        {
+          "name": "Combined Thursday & Saturday",
+          "subPath": "combined-thursday-saturday/glen",
+          "file": "sources/2026/results/series-99253.html"
+        },
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/glen",
+          "file": "sources/2026/results/series-95499.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/glen",
+          "file": "sources/2026/results/series-99187.html"
+        },
+        {
+          "name": "Tuesday Overall",
+          "subPath": "tuesday-overall/glen",
+          "file": "sources/2026/results/series-95501.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/glen",
+          "file": "sources/2026/results/series-99190.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/glen",
+          "file": "sources/2026/results/series-99188.html"
+        }
+      ],
+      "folders": [
+        {
+          "path": "combined-thursday-saturday",
+          "label": "Combined Thursday & Saturday"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-glen-mermaid-py",
+      "id": "2635a42f-6c99-5ffe-acba-c6883f667d2d",
+      "publishedSlug": "2026",
+      "name": "Glen-Mermaid PY 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/glen-mermaid-py",
+          "file": "sources/2026/results/series-95497.html"
+        },
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/glen-mermaid-py",
+          "file": "sources/2026/results/series-95496.html"
+        },
+        {
+          "name": "Tuesday Overall",
+          "subPath": "tuesday-overall/glen-mermaid-py",
+          "file": "sources/2026/results/series-95498.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-idra-14",
+      "id": "9acf71e5-84ef-559f-b07f-f3701e7f4853",
+      "publishedSlug": "2026",
+      "name": "IDRA 14 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/idra-14",
+          "file": "sources/2026/results/series-95589.html"
+        },
+        {
+          "name": "Tuesday Overall",
+          "subPath": "tuesday-overall/idra-14",
+          "file": "sources/2026/results/series-95588.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/idra-14",
+          "file": "sources/2026/results/series-99191.html"
+        },
+        {
+          "name": "Tuesday Series A",
+          "subPath": "tuesday-series-a/idra-14",
+          "file": "sources/2026/results/series-99193.html"
+        },
+        {
+          "name": "Tuesday Series B",
+          "subPath": "tuesday-series-b/idra-14",
+          "file": "sources/2026/results/series-99194.html"
+        },
+        {
+          "name": "Tuesday Series C",
+          "subPath": "tuesday-series-c/idra-14",
+          "file": "sources/2026/results/series-99195.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/idra-14",
+          "file": "sources/2026/results/series-99192.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-ilca-6",
+      "id": "cdc2b5b4-bd49-5262-a219-a59caf56dd6e",
+      "publishedSlug": "2026",
+      "name": "ILCA 6 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/ilca-6",
+          "file": "sources/2026/results/series-95598.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/ilca-6",
+          "file": "sources/2026/results/series-99196.html"
+        },
+        {
+          "name": "Tuesday Overall",
+          "subPath": "tuesday-overall/ilca-6",
+          "file": "sources/2026/results/series-95596.html"
+        },
+        {
+          "name": "Tuesday Series A",
+          "subPath": "tuesday-series-a/ilca-6",
+          "file": "sources/2026/results/series-99198.html"
+        },
+        {
+          "name": "Tuesday Series B",
+          "subPath": "tuesday-series-b/ilca-6",
+          "file": "sources/2026/results/series-99199.html"
+        },
+        {
+          "name": "Tuesday Series C",
+          "subPath": "tuesday-series-c/ilca-6",
+          "file": "sources/2026/results/series-99200.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/ilca-6",
+          "file": "sources/2026/results/series-99197.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-ilca-7",
+      "id": "85b85b9b-9097-57a2-9a19-e89acb9c9e21",
+      "publishedSlug": "2026",
+      "name": "ILCA 7 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/ilca-7",
+          "file": "sources/2026/results/series-95602.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/ilca-7",
+          "file": "sources/2026/results/series-99201.html"
+        },
+        {
+          "name": "Tuesday Overall",
+          "subPath": "tuesday-overall/ilca-7",
+          "file": "sources/2026/results/series-95600.html"
+        },
+        {
+          "name": "Tuesday Series A",
+          "subPath": "tuesday-series-a/ilca-7",
+          "file": "sources/2026/results/series-99203.html"
+        },
+        {
+          "name": "Tuesday Series B",
+          "subPath": "tuesday-series-b/ilca-7",
+          "file": "sources/2026/results/series-99204.html"
+        },
+        {
+          "name": "Tuesday Series C",
+          "subPath": "tuesday-series-c/ilca-7",
+          "file": "sources/2026/results/series-99205.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/ilca-7",
+          "file": "sources/2026/results/series-99202.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-j-80",
+      "id": "2222bd51-79bd-546c-9f1d-8d846cb0e17c",
+      "publishedSlug": "2026",
+      "name": "J 80 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/j-80",
+          "file": "sources/2026/results/series-95875.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/j-80",
+          "file": "sources/2026/results/series-99223.html"
+        },
+        {
+          "name": "Tuesday Overall",
+          "subPath": "tuesday-overall/j-80",
+          "file": "sources/2026/results/series-95877.html"
+        },
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/j-80",
+          "file": "sources/2026/results/series-95876.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/j-80",
+          "file": "sources/2026/results/series-99225.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/j-80",
+          "file": "sources/2026/results/series-99226.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/j-80",
+          "file": "sources/2026/results/series-99224.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-py-class",
+      "id": "88b3ef74-9aa6-5c90-80a5-ebd499e85f1e",
+      "publishedSlug": "2026",
+      "name": "PY Class 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/py-class",
+          "file": "sources/2026/results/series-95594.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/py-class",
+          "file": "sources/2026/results/series-99206.html"
+        },
+        {
+          "name": "Tuesday Overall",
+          "subPath": "tuesday-overall/py-class",
+          "file": "sources/2026/results/series-95592.html"
+        },
+        {
+          "name": "Tuesday Series A",
+          "subPath": "tuesday-series-a/py-class",
+          "file": "sources/2026/results/series-99208.html"
+        },
+        {
+          "name": "Tuesday Series B",
+          "subPath": "tuesday-series-b/py-class",
+          "file": "sources/2026/results/series-99209.html"
+        },
+        {
+          "name": "Tuesday Series C",
+          "subPath": "tuesday-series-c/py-class",
+          "file": "sources/2026/results/series-99210.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/py-class",
+          "file": "sources/2026/results/series-99207.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-ruffian-23",
+      "id": "fe4d305c-5671-543d-aac1-88271ab257a2",
+      "publishedSlug": "2026",
+      "name": "Ruffian 23 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/ruffian-23",
+          "file": "sources/2026/results/series-95488.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/ruffian-23",
+          "file": "sources/2026/results/series-97651.html"
+        },
+        {
+          "name": "Combined Thursday & Saturday",
+          "subPath": "combined-thursday-saturday/ruffian-23",
+          "file": "sources/2026/results/series-99255.html"
+        },
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/ruffian-23",
+          "file": "sources/2026/results/series-95487.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/ruffian-23",
+          "file": "sources/2026/results/series-97649.html"
+        },
+        {
+          "name": "Tuesday Overall",
+          "subPath": "tuesday-overall/ruffian-23",
+          "file": "sources/2026/results/series-95510.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/ruffian-23",
+          "file": "sources/2026/results/series-97652.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/ruffian-23",
+          "file": "sources/2026/results/series-97650.html"
+        }
+      ],
+      "folders": [
+        {
+          "path": "combined-thursday-saturday",
+          "label": "Combined Thursday & Saturday"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-sb20",
+      "id": "62c01a87-453d-55bf-a251-9a919759a467",
+      "publishedSlug": "2026",
+      "name": "SB20 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/sb20",
+          "file": "sources/2026/results/series-95490.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/sb20",
+          "file": "sources/2026/results/series-99213.html"
+        },
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/sb20",
+          "file": "sources/2026/results/series-95489.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/sb20",
+          "file": "sources/2026/results/series-99211.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/sb20",
+          "file": "sources/2026/results/series-99214.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/sb20",
+          "file": "sources/2026/results/series-99212.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-shipman",
+      "id": "74654481-df29-5e10-909e-20319c206130",
+      "publishedSlug": "2026",
+      "name": "Shipman 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/shipman",
+          "file": "sources/2026/results/series-95492.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/shipman",
+          "file": "sources/2026/results/series-99217.html"
+        },
+        {
+          "name": "Combined Thursday & Saturday",
+          "subPath": "combined-thursday-saturday/shipman",
+          "file": "sources/2026/results/series-99256.html"
+        },
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/shipman",
+          "file": "sources/2026/results/series-95491.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/shipman",
+          "file": "sources/2026/results/series-99215.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/shipman",
+          "file": "sources/2026/results/series-99218.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/shipman",
+          "file": "sources/2026/results/series-99216.html"
+        }
+      ],
+      "folders": [
+        {
+          "path": "combined-thursday-saturday",
+          "label": "Combined Thursday & Saturday"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-sportsboats",
+      "id": "7297e30a-1697-5158-9e25-dde563516b4b",
+      "publishedSlug": "2026",
+      "name": "Sportsboats 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Thursday Overall",
+          "subPath": "thursday-overall/sportsboats",
+          "file": "sources/2026/results/series-95495.html"
+        },
+        {
+          "name": "Thursday Series A",
+          "subPath": "thursday-series-a/sportsboats",
+          "file": "sources/2026/results/series-99221.html"
+        },
+        {
+          "name": "Saturday Overall",
+          "subPath": "saturday-overall/sportsboats",
+          "file": "sources/2026/results/series-95494.html"
+        },
+        {
+          "name": "Saturday Series A",
+          "subPath": "saturday-series-a/sportsboats",
+          "file": "sources/2026/results/series-99219.html"
+        },
+        {
+          "name": "Tuesday Overall",
+          "subPath": "tuesday-overall/sportsboats",
+          "file": "sources/2026/results/series-95507.html"
+        },
+        {
+          "name": "Thursday Series B",
+          "subPath": "thursday-series-b/sportsboats",
+          "file": "sources/2026/results/series-99222.html"
+        },
+        {
+          "name": "Saturday Series B",
+          "subPath": "saturday-series-b/sportsboats",
+          "file": "sources/2026/results/series-99220.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-water-wag",
+      "id": "da370f4d-193b-52ec-9272-3db4532c853e",
+      "publishedSlug": "2026",
+      "name": "Water Wag 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "2026 Summer Series",
+          "subPath": "2026-summer-series/water-wag",
+          "file": "sources/2026/results/series-95516.html"
+        },
+        {
+          "name": "Wednesday Series A",
+          "subPath": "wednesday-series-a/water-wag",
+          "file": "sources/2026/results/series-99227.html"
+        },
+        {
+          "name": "Wednesday Series B",
+          "subPath": "wednesday-series-b/water-wag",
+          "file": "sources/2026/results/series-99228.html"
+        },
+        {
+          "name": "Wednesday Series C",
+          "subPath": "wednesday-series-c/water-wag",
+          "file": "sources/2026/results/series-99229.html"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-women-on-the-water-tue",
+      "id": "dbbfe46c-7d69-5c99-b768-60f868506eaf",
+      "publishedSlug": "2026",
+      "name": "Women on the Water (Tue) 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2026-04-27",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Tuesday Overall",
+          "subPath": "tuesday-overall/women-on-the-water-tue",
+          "file": "sources/2026/results/series-95505.html"
+        }
+      ]
     }
   ]
 }

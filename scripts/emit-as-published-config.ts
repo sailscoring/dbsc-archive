@@ -6,7 +6,8 @@
  * HalSail series pages ("2024 Saturday Series A", "Saturday Overall", …)
  * becomes a fleet page under the class's slug. The whole mapping comes from
  * the per-year `catalog.json` the capture step wrote, so this needs no
- * network and re-runs deterministically.
+ * network and re-runs deterministically. A season captured from `archive.halsail.com`
+ * is read as `halsail`, one captured from the live site as `halsail-live`.
  *
  *   pnpm emit-as-published            # writes ./as-published.config.json
  *
@@ -17,6 +18,10 @@
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+
+import { decodeCapture } from '../../sailscoring/lib/archive-kit/capture-encoding';
+import { parseHalsailHtml, type HalsailPage } from '../../sailscoring/lib/archive-kit/halsail-html';
+import { parseHalsailLiveHtml } from '../../sailscoring/lib/archive-kit/halsail-live-html';
 
 /**
  * The public URL scheme reuses the reconstruction era's: one shared slug per
@@ -36,6 +41,15 @@ const CLASS_ALIASES: Record<string, string> = {
   Sportsboats: 'Mixed Sportsboats',
   'Cruisers 4A-5A NS VPRS': 'Cruisers 4-5A VPRS',
   'Cruisers 4B-5B NS VPRS': 'Cruisers 4-5B VPRS',
+};
+
+/** HalSail series published under the wrong name, keyed `{year}|{series
+ *  key}` → the name the page is published under. Each is a judgement call,
+ *  recorded with its evidence in CLARIFICATIONS.md. */
+const SERIES_NAME_CORRECTIONS: Record<string, string> = {
+  // Cruisers 1 - J109: a second "Thursday Series A", whose races follow on
+  // from the first's — Thursday Series B.
+  '2026|98924': 'Thursday Series B',
 };
 
 /** Name-join normalisation: drop a trailing day qualifier, the "(A+B)"
@@ -113,11 +127,26 @@ interface CatalogClass {
 }
 
 interface Catalog {
-  dsKey: string;
   name: string;
   year: string;
+  /** `https://archive.halsail.com` for a season captured from the archive,
+   *  `https://halsail.com` for one captured while still on the live site. */
+  source: string;
   classes: CatalogClass[];
 }
+
+type Source = 'halsail' | 'halsail-live';
+
+function sourceOf(catalog: Catalog): Source {
+  return new URL(catalog.source).hostname === 'archive.halsail.com' ? 'halsail' : 'halsail-live';
+}
+
+/** A captured page, read with the same parser `archive-generate` uses. */
+function readPage(file: string, source: Source): HalsailPage {
+  const parse = source === 'halsail' ? parseHalsailHtml : parseHalsailLiveHtml;
+  return parse(decodeCapture(readFileSync(file)).text);
+}
+
 
 interface ConfigFleet {
   name: string;
@@ -145,7 +174,7 @@ interface ConfigSeries {
   startDate: string;
   venueUrl: string;
   venueLogoUrl: string;
-  source: 'halsail';
+  source: Source;
   /** Publish this event's fleets as race results alone (app #347) — a one-off
    *  event, not a series. Curated in as-published-race-results.json. */
   detail?: 'races';
@@ -211,20 +240,28 @@ function run(): number {
   const folderNames = new Map<string, string>();
   const series: ConfigSeries[] = [];
   for (const year of years) {
-    let catalog: Catalog;
-    try {
-      catalog = JSON.parse(
-        readFileSync(join(sourcesDir, year, 'catalog.json'), 'utf8'),
-      ) as Catalog;
-    } catch {
-      continue; // 2026-live has no archive catalog
-    }
+    const catalog = JSON.parse(
+      readFileSync(join(sourcesDir, year, 'catalog.json'), 'utf8'),
+    ) as Catalog;
+    const source = sourceOf(catalog);
     for (const cls of catalog.classes) {
       const key = `dbsc-${year}-${kebab(cls.name)}`;
       const clsNorm = normName(CLASS_ALIASES[cls.name] ?? cls.name);
       const usedSubPaths = new Set<string>();
       const day = classDay(cls.name);
-      const fleets: ConfigFleet[] = cls.series.map((s) => {
+      // HalSail can file a series under "with results" when it holds only
+      // its race schedule: nothing was published there, so it gets no page.
+      const published = cls.series.filter((s) => {
+        const page = readPage(join(sourcesDir, year, s.resultsPath), source);
+        if (!page.overall && page.races.length === 0) {
+          console.log(`  - ${year} ${cls.name} / ${s.name}: no results on the page, left out`);
+          return false;
+        }
+        return true;
+      });
+      const fleets: ConfigFleet[] = published.map((captured) => {
+        const corrected = SERIES_NAME_CORRECTIONS[`${year}|${captured.key}`];
+        const s = corrected ? { ...captured, name: corrected } : captured;
         let pin = pins.get(`${year}|${normName(s.name)}|${clsNorm}`);
         if (pin && day) {
           const pageDay = subSeriesDay(pin.subSeries);
@@ -279,7 +316,7 @@ function run(): number {
         // The catalog carries no dates; late April is when the DBSC summer
         // season starts, and the year is what the app's grouping reads.
         startDate: `${year}-04-27`,
-        source: 'halsail',
+        source,
         ...(raceResults[key] ? { detail: 'races' as const } : {}),
         fleets,
       });
