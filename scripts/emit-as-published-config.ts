@@ -5,8 +5,9 @@
  * One as-published series per (class, dataset year); each of the class's
  * HalSail series pages ("2024 Saturday Series A", "Saturday Overall", …)
  * becomes a fleet page under the class's slug. The whole mapping comes from
- * the per-year `catalog.json` the capture step wrote, so this needs no
- * network and re-runs deterministically. A season captured from `archive.halsail.com`
+ * the per-year `catalog.json` the capture step wrote, and each series is
+ * dated by the races its captured pages carry, so this needs no network and
+ * re-runs deterministically. A season captured from `archive.halsail.com`
  * is read as `halsail`, one captured from the live site as `halsail-live`.
  *
  *   pnpm emit-as-published            # writes ./as-published.config.json
@@ -147,6 +148,14 @@ function readPage(file: string, source: Source): HalsailPage {
   return parse(decodeCapture(readFileSync(file)).text);
 }
 
+/** The first and last race dates a series' pages published. */
+function raceDates(pages: HalsailPage[]): { startDate: string; endDate: string } | null {
+  const dates = pages
+    .flatMap((page) => page.races)
+    .flatMap((race) => (race.date ? [race.date] : []))
+    .sort();
+  return dates.length > 0 ? { startDate: dates[0], endDate: dates[dates.length - 1] } : null;
+}
 
 interface ConfigFleet {
   name: string;
@@ -172,6 +181,7 @@ interface ConfigSeries {
   name: string;
   venue: string;
   startDate: string;
+  endDate?: string;
   venueUrl: string;
   venueLogoUrl: string;
   source: Source;
@@ -251,12 +261,14 @@ function run(): number {
       const day = classDay(cls.name);
       // HalSail can file a series under "with results" when it holds only
       // its race schedule: nothing was published there, so it gets no page.
+      const pages = new Map<string, HalsailPage>();
       const published = cls.series.filter((s) => {
         const page = readPage(join(sourcesDir, year, s.resultsPath), source);
         if (!page.overall && page.races.length === 0) {
           console.log(`  - ${year} ${cls.name} / ${s.name}: no results on the page, left out`);
           return false;
         }
+        pages.set(s.key, page);
         return true;
       });
       const fleets: ConfigFleet[] = published.map((captured) => {
@@ -299,6 +311,8 @@ function run(): number {
         };
       });
       if (fleets.length === 0) continue;
+      const dates = raceDates([...pages.values()]);
+      if (!dates) console.error(`  ! ${key}: no dated race on any page — dated by the season`);
       series.push({
         key,
         id: uuidv5(`${REPO_KEY}/series/${key}`),
@@ -313,9 +327,9 @@ function run(): number {
         venue: 'Dublin Bay',
         venueUrl: 'https://www.dbsc.org',
         venueLogoUrl: 'https://logos.sailscoring.ie/dbsc.png',
-        // The catalog carries no dates; late April is when the DBSC summer
-        // season starts, and the year is what the app's grouping reads.
-        startDate: `${year}-04-27`,
+        // Dated by the races its pages published; a series with no dated
+        // race falls back to the season's year.
+        ...(dates ?? { startDate: year }),
         source,
         ...(raceResults[key] ? { detail: 'races' as const } : {}),
         fleets,
