@@ -7,15 +7,18 @@ covers the working conventions.
 ## What this repo is
 
 A data pipeline, not an application. It captures Dublin Bay Sailing Club's
-published HalSail results verbatim, and emits the **as-published** ingest
-config (app ADR-010) that feeds them into Sail Scoring's `dbsc` workspace,
-where they are shown as published and never re-scored.
+published HalSail results verbatim, and the Turkey Shoot's YR3 PDFs from
+dbsc.ie, and emits the **as-published** ingest config (app ADR-010) that
+feeds them into Sail Scoring's `dbsc` workspace, where they are shown as
+published and never re-scored.
 
 It is a sibling of `bray-archive`, `irish-sailing-archive`, `hyc-archive`,
 `iodai-archive` and the other archive repos, and closest in shape to
 `bray-archive`, the other HalSail archive. Unlike Bray's hand-curated series
 list, DBSC's series are derived from HalSail's own class→series catalog:
-one series per (class, year), a page per HalSail series. Domain background
+one series per (class, year), a page per HalSail series. The Turkey Shoot
+seasons are the exception, listed by hand in `sources/yr3-series.json`.
+Domain background
 lives in the app repo under `../sailscoring/docs/`.
 
 ## Commands
@@ -24,6 +27,7 @@ lives in the app repo under `../sailscoring/docs/`.
 pnpm install
 pnpm capture --year=2025          # a season on archive.halsail.com
 pnpm capture:live --year=2026     # a season still on halsail.com
+pnpm capture:yr3                  # the Turkey Shoot PDFs on dbsc.ie (needs pdftotext)
 pnpm emit-as-published            # catalogs + captures → as-published.config.json
 pnpm typecheck
 ```
@@ -34,7 +38,7 @@ Then, from the app checkout:
 ## Rules that are easy to get wrong
 
 1. **Be a good citizen to the servers.** Keep the single-threaded 0.75 s
-   delay in both captures; never parallelise. Files on disk are reused, so
+   delay in every capture; never parallelise. Files on disk are reused, so
    re-runs are cheap — re-fetch only when there is reason to believe a page
    changed.
 
@@ -45,8 +49,10 @@ Then, from the app checkout:
    for post-season corrections.
 
 3. **Source pages are verbatim and third-party.** The `*.html` under
-   `sources/` are unmodified HalSail output, kept for reproducibility. Do not
-   edit them, transcode them, or relicense them (see README "Licensing").
+   `sources/` are unmodified HalSail output, and the `*.pdf` unmodified
+   dbsc.ie uploads, kept for reproducibility. Do not edit them, transcode
+   them, or relicense them (see README "Licensing"). A PDF's `.txt` is
+   `pdftotext -layout` output: regenerate it, never edit it.
 
 4. **Archive keys are season-local.** An archive ClassKey or SeriesKey
    (e.g. `13`) means something only within its season's dataset.

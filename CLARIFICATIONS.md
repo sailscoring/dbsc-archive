@@ -50,6 +50,85 @@ and says so.
 
 *Verified*: the captured page.
 
+### E. Which Turkey Shoot uploads are used (2023, 2025, 2026)
+
+Several Turkey Shoot results were uploaded to dbsc.ie more than once
+(`sources/yr3-series.json` lists the copy used):
+
+- 2023, 5 November: `Turkey-Shoot-Results-Week-one.pdf` (7 November) and
+  `Turkey-Shoot-Results-5th-November-2023.pdf` (21 November) have the same
+  text; the second, named for its date, is used.
+- 2023, 19 and 26 November and 3 December: each was uploaded twice, as
+  byte-identical files (`…-1-1.pdf`, `…doc-1-1.pdf`); the first is used.
+- 2023, 10 December: a `Provisional` sheet (13 December) and an `Amended`
+  one (15 December), each twice. The amended sheet is used: it adds a
+  disqualification and changes the places that follow from it.
+- 2025: one upload a race, and the overall sheet of 20 December.
+- 2026: one upload a race. No results were posted for 22 November, nor yet
+  for 13 December.
+
+*Verified*: the PDFs' text, compared.
+
+### F. Turkey Shoot standings put together from the race sheets (2023, 2026)
+
+DBSC published no overall sheet for 2023 or 2026, only a sheet per race
+whose last two columns are the cumulative nett points and place. The
+standings table is put together from those sheets, and every figure in it is
+one YR3 printed: each race's points from its own sheet, the nett points and
+place from the last sheet. The race sheets' worded results are abbreviated
+as YR3's own overall sheet abbreviates them (Retired is RAF, Did Not Compete
+DNC, and so on).
+
+A boat that isn't listed in a race — a late entry — has points for it in the
+nett, but no sheet prints them. Those cells read `INL`, YR3's own code for
+it, with no points (Gladiator and Foxtrot, 2026). A boat that drops off the
+later sheets has no place (George 6, 2023, listed only on 5 November).
+
+2023 is scored with one discard, but the race sheets don't say which race
+was discarded, so no result is marked as one.
+
+*Inferred*: that a missing race is YR3's `INL` (the 2025 overall sheet
+prints it, with points, for boats missing from a race sheet).
+
+### G. Where the Turkey Shoot sheets disagree with each other
+
+Each sheet is shown as printed; where they disagree, nothing is reconciled.
+
+- The headers of 15 November and 6 December 2026 are dated 2019. The race
+  dates come from `sources/yr3-series.json`, and the generator checks only
+  the printed day and month against them.
+- Two boats' sail numbers were corrected during 2025 (George 3, 311 then
+  131; Jay Z, 443 then 433), and one boat's name changes spelling in 2023
+  (Blasty / Blast on Chimaera, 2160). YR3 carried each boat's points across,
+  so each is one competitor.
+- 2025: the 2 November sheet scores Did Not Compete as 75 points; the overall
+  sheet, and the cumulative columns of every later sheet, count it as 74.
+- 2025: the overall sheet breaks most ties in the series places (George 3 11,
+  Re Quest 12, both on 91 points), where the 7 December sheet's cumulative
+  place shows them tied (11=).
+
+*Verified*: the sheets' text.
+
+### H. How the Turkey Shoot scores a boat that didn't finish (2026)
+
+The 2026 sailing instructions score the series under the Low Point System of
+RRS Appendix A, with no discards. Under A5.2 a boat that did not finish, or
+did not come to the start, scores the number of entries plus one. YR3 scores
+them differently, and the scores change each race:
+
+- Did Not Finish, Retired and Did Not Start score the number of boats that
+  came to the start, plus one (60, 60, 57, 62, 59 over the five races).
+- Did Not Compete scores the number of boats listed on that race's sheet,
+  plus two (71, 72, 73, 73, 73).
+- Ties in a race's points are left as ties.
+
+The results are shown as published, not re-scored. Scored under A5.2 with
+A8's tie-breaks, 38 of the 71 boats would change places, none by more than
+six; the top twelve would not change.
+
+*Question for DBSC*: is the scoring of boats that don't finish intended, or
+what YR3 does by default?
+
 ## From the reconstruction (June–July 2026)
 
 Until the as-published ingest, this repo rebuilt DBSC's seasons and

@@ -24,6 +24,8 @@ import { decodeCapture } from '../../sailscoring/lib/archive-kit/capture-encodin
 import { parseHalsailHtml, type HalsailPage } from '../../sailscoring/lib/archive-kit/halsail-html';
 import { parseHalsailLiveHtml } from '../../sailscoring/lib/archive-kit/halsail-live-html';
 
+import { readYr3Series, textPath, type Yr3Series } from './yr3-series';
+
 /**
  * The public URL scheme reuses the reconstruction era's: one shared slug per
  * season year, each fleet page at `{sub-series}/{class}` beneath it
@@ -136,7 +138,7 @@ interface Catalog {
   classes: CatalogClass[];
 }
 
-type Source = 'halsail' | 'halsail-live';
+type Source = 'halsail' | 'halsail-live' | 'yr3';
 
 function sourceOf(catalog: Catalog): Source {
   return new URL(catalog.source).hostname === 'archive.halsail.com' ? 'halsail' : 'halsail-live';
@@ -157,11 +159,14 @@ function raceDates(pages: HalsailPage[]): { startDate: string; endDate: string }
   return dates.length > 0 ? { startDate: dates[0], endDate: dates[dates.length - 1] } : null;
 }
 
-interface ConfigFleet {
-  name: string;
-  subPath: string;
-  file: string;
-}
+type ConfigFleet =
+  | { name: string; subPath: string; file: string }
+  | {
+      name: string;
+      subPath: string;
+      races: Array<{ file: string; date: string }>;
+      overall?: string;
+    };
 
 function loadPins(): Map<string, PinnedPage> {
   const raw = JSON.parse(readFileSync('published-paths.json', 'utf8')) as {
@@ -184,6 +189,9 @@ interface ConfigSeries {
   endDate?: string;
   venueUrl: string;
   venueLogoUrl: string;
+  eventUrl?: string;
+  sponsors?: Array<{ name: string }>;
+  seriesNote?: string;
   source: Source;
   /** Publish this event's fleets as race results alone (app #347) — a one-off
    *  event, not a series. Curated in as-published-race-results.json. */
@@ -338,6 +346,8 @@ function run(): number {
     }
   }
 
+  series.push(...readYr3Series().map(yr3ConfigSeries));
+
   // Paths are a per-year namespace shared by every class — a collision
   // across series would make the ingest reject the corpus.
   const seen = new Set<string>();
@@ -381,6 +391,9 @@ function run(): number {
     if (folders.length > 0) s.folders = folders;
   }
 
+  for (const s of series) if (!years.includes(s.publishedSlug)) years.push(s.publishedSlug);
+  years.sort();
+
   const config = {
     version: 1,
     out: 'as-published',
@@ -398,6 +411,43 @@ function run(): number {
     if (!raceResultKeys.has(k)) console.error(`  ! stale race-results entry (no such series): ${k}`);
   }
   return 0;
+}
+
+/** A series DBSC scored with YR3 and published as a PDF per race. */
+function yr3ConfigSeries(s: Yr3Series): ConfigSeries {
+  const dates = s.races.map((r) => r.date).sort();
+  const note = s.overall
+    ? 'Scored with YR3, and first published by Dublin Bay Sailing Club as a PDF' +
+      ' for each race, with an overall table at the end of the season.'
+    : 'Scored with YR3, and first published by Dublin Bay Sailing Club as a PDF' +
+      ' for each race, with no overall table. The standings here are put together' +
+      " from those results: each race's points as its own result printed them, and" +
+      " the nett points and place from the last race's cumulative columns. INL marks" +
+      ' a race a boat was not listed in: its points count in the nett, but were never' +
+      ' printed.';
+  return {
+    key: s.key,
+    id: uuidv5(`${REPO_KEY}/series/${s.key}`),
+    publishedSlug: s.season,
+    name: s.name,
+    venue: 'Dublin Bay',
+    venueUrl: 'https://www.dbsc.org',
+    venueLogoUrl: 'https://logos.sailscoring.ie/dbsc.png',
+    ...(s.eventUrl ? { eventUrl: s.eventUrl } : {}),
+    ...(s.sponsors ? { sponsors: s.sponsors } : {}),
+    startDate: dates[0],
+    endDate: dates[dates.length - 1],
+    source: 'yr3',
+    seriesNote: note,
+    fleets: [
+      {
+        name: s.fleet,
+        subPath: s.subPath,
+        races: s.races.map((r) => ({ file: join('sources', textPath(r.url)), date: r.date })),
+        ...(s.overall ? { overall: join('sources', textPath(s.overall)) } : {}),
+      },
+    ],
+  };
 }
 
 process.exit(run());

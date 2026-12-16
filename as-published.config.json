@@ -9963,6 +9963,132 @@
           "file": "sources/2026/results/series-95505.html"
         }
       ]
+    },
+    {
+      "key": "dbsc-2023-turkey-shoot",
+      "id": "d425af50-520c-50ce-9aaa-d8e696a38dc1",
+      "publishedSlug": "2023",
+      "name": "Turkey Shoot 2023",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "sponsors": [
+        {
+          "name": "Roe & Co"
+        }
+      ],
+      "startDate": "2023-11-05",
+      "endDate": "2023-12-10",
+      "source": "yr3",
+      "seriesNote": "Scored with YR3, and first published by Dublin Bay Sailing Club as a PDF for each race, with no overall table. The standings here are put together from those results: each race's points as its own result printed them, and the nett points and place from the last race's cumulative columns. INL marks a race a boat was not listed in: its points count in the nett, but were never printed.",
+      "fleets": [
+        {
+          "name": "Turkey Shoot",
+          "subPath": "turkey-shoot",
+          "races": [
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2023/11/Turkey-Shoot-Results-5th-November-2023.txt",
+              "date": "2023-11-05"
+            },
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2023/11/Results-Turkey-Shoot-19th-November-2023-.txt",
+              "date": "2023-11-19"
+            },
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2023/11/Turkey-Shoot-Results-26th-November-2023-.txt",
+              "date": "2023-11-26"
+            },
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2023/12/Turkey-Shoot-3rd-December-2023.doc-1.txt",
+              "date": "2023-12-03"
+            },
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2023/12/Turkey-Shoot-10th-December-2023.doc-Amended.txt",
+              "date": "2023-12-10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2025-turkey-shoot",
+      "id": "6ef6ec53-c3ed-58db-99f7-06048209c71a",
+      "publishedSlug": "2025",
+      "name": "Turkey Shoot 2025",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2025-11-02",
+      "endDate": "2025-12-07",
+      "source": "yr3",
+      "seriesNote": "Scored with YR3, and first published by Dublin Bay Sailing Club as a PDF for each race, with an overall table at the end of the season.",
+      "fleets": [
+        {
+          "name": "Turkey Shoot",
+          "subPath": "turkey-shoot",
+          "races": [
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2025/11/02-Nov-Turkey-Shoot-results.txt",
+              "date": "2025-11-02"
+            },
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2025/11/Results-Turkey-Shoot-16-Nov-2025.txt",
+              "date": "2025-11-16"
+            },
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2025/12/Results-Turkey-Shoot-30-Nov.txt",
+              "date": "2025-11-30"
+            },
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2025/12/Results-Turkey-Shoot-07-Dec.txt",
+              "date": "2025-12-07"
+            }
+          ],
+          "overall": "sources/dbsc.ie/wp-content/uploads/2025/12/Turkey-Shoot-Overalls-2025.txt"
+        }
+      ]
+    },
+    {
+      "key": "dbsc-2026-turkey-shoot",
+      "id": "e916d213-ea73-5f96-84de-adc1492a7aa0",
+      "publishedSlug": "2026",
+      "name": "Turkey Shoot 2026",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "eventUrl": "https://dbsc.ie/2026/10/12/turkey-shoot-2026/",
+      "startDate": "2026-11-01",
+      "endDate": "2026-12-06",
+      "source": "yr3",
+      "seriesNote": "Scored with YR3, and first published by Dublin Bay Sailing Club as a PDF for each race, with no overall table. The standings here are put together from those results: each race's points as its own result printed them, and the nett points and place from the last race's cumulative columns. INL marks a race a boat was not listed in: its points count in the nett, but were never printed.",
+      "fleets": [
+        {
+          "name": "Turkey Shoot",
+          "subPath": "turkey-shoot",
+          "races": [
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2026/10/Turkey-Shoot-Results-01-Nov.txt",
+              "date": "2026-11-01"
+            },
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2026/10/Turkey-Shoot-Results-08-Nov.txt",
+              "date": "2026-11-08"
+            },
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2026/10/Turkey-Shoot-Results-15-Nov.txt",
+              "date": "2026-11-15"
+            },
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2026/10/Turkey-Shoot-Results-29-Nov.txt",
+              "date": "2026-11-29"
+            },
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2026/10/Turkey-Shoot-Results-06-Dec.txt",
+              "date": "2026-12-06"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -13,6 +13,9 @@ The captures come from DBSC's published HalSail results, on one of two sites:
 The endpoints of both are described in full in the app repo's
 `docs/notes/halsail/querying-public-results.md`.
 
+The Turkey Shoot, a winter series HalSail doesn't score, comes from PDFs on
+dbsc.ie: see [dbsc.ie (the Turkey Shoot)](#dbscie-the-turkey-shoot).
+
 ## The archive
 
 ### Account and datasets
@@ -67,6 +70,25 @@ Captured by `scripts/halsail-live-capture.ts` into the same layout as an archive
 season: the shell as `sources/<year>/_public-{id}.html`, the catalog as
 `catalog.json` (which records `source`, `shellSeriesId` and `fetchedAt`), and
 each `_Boat` fragment as `results/series-{seriesId}.html`, written as received.
+
+## dbsc.ie (the Turkey Shoot)
+
+DBSC scores its Turkey Shoot with YR3, a DOS scoring program, and posts each
+race's results as a PDF on the event's page on dbsc.ie (for 2026,
+<https://dbsc.ie/2026/10/12/turkey-shoot-2026/>). Each PDF is YR3's text
+printout pasted into a Word document, so it has a real text layer. 2025 adds
+an overall sheet ("OVERALLS") at the end of the season.
+
+The PDFs were found through the site's media library,
+`GET /wp-json/wp/v2/media?search=turkey`. It holds Turkey Shoot results for
+2023 onwards; 2024's are a spreadsheet's printout, not YR3's, and are not
+ingested. Several results were uploaded more than once: which copy is used,
+and why, is in `CLARIFICATIONS.md`.
+
+`scripts/yr3-capture.ts` fetches the PDFs listed in `sources/yr3-series.json`
+to `sources/dbsc.ie/wp-content/uploads/...`, mirroring their URLs, and writes
+the text beside each (`pdftotext -layout`, poppler 26.08). The app's YR3
+parser reads the text; the PDF is kept as the source of record.
 
 ## DBSC Yearbook (trophy winners)
 
