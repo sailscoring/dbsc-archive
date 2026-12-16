@@ -1,0 +1,49 @@
+{
+  "_comment": "DBSC series scored with YR3 and published as PDFs on dbsc.ie, listed by hand. Each race's PDF is listed in race order with the race's date; `overall` is the season's overall sheet, where DBSC published one. See CLARIFICATIONS.md for the choice among re-uploaded files.",
+  "series": [
+    {
+      "key": "dbsc-2023-turkey-shoot",
+      "season": "2023",
+      "name": "Turkey Shoot 2023",
+      "subPath": "turkey-shoot",
+      "fleet": "Turkey Shoot",
+      "sponsors": [{ "name": "Roe & Co" }],
+      "races": [
+        { "url": "https://dbsc.ie/wp-content/uploads/2023/11/Turkey-Shoot-Results-5th-November-2023.pdf", "date": "2023-11-05" },
+        { "url": "https://dbsc.ie/wp-content/uploads/2023/11/Results-Turkey-Shoot-19th-November-2023-.pdf", "date": "2023-11-19" },
+        { "url": "https://dbsc.ie/wp-content/uploads/2023/11/Turkey-Shoot-Results-26th-November-2023-.pdf", "date": "2023-11-26" },
+        { "url": "https://dbsc.ie/wp-content/uploads/2023/12/Turkey-Shoot-3rd-December-2023.doc-1.pdf", "date": "2023-12-03" },
+        { "url": "https://dbsc.ie/wp-content/uploads/2023/12/Turkey-Shoot-10th-December-2023.doc-Amended.pdf", "date": "2023-12-10" }
+      ]
+    },
+    {
+      "key": "dbsc-2025-turkey-shoot",
+      "season": "2025",
+      "name": "Turkey Shoot 2025",
+      "subPath": "turkey-shoot",
+      "fleet": "Turkey Shoot",
+      "races": [
+        { "url": "https://dbsc.ie/wp-content/uploads/2025/11/02-Nov-Turkey-Shoot-results.pdf", "date": "2025-11-02" },
+        { "url": "https://dbsc.ie/wp-content/uploads/2025/11/Results-Turkey-Shoot-16-Nov-2025.pdf", "date": "2025-11-16" },
+        { "url": "https://dbsc.ie/wp-content/uploads/2025/12/Results-Turkey-Shoot-30-Nov.pdf", "date": "2025-11-30" },
+        { "url": "https://dbsc.ie/wp-content/uploads/2025/12/Results-Turkey-Shoot-07-Dec.pdf", "date": "2025-12-07" }
+      ],
+      "overall": "https://dbsc.ie/wp-content/uploads/2025/12/Turkey-Shoot-Overalls-2025.pdf"
+    },
+    {
+      "key": "dbsc-2026-turkey-shoot",
+      "season": "2026",
+      "name": "Turkey Shoot 2026",
+      "subPath": "turkey-shoot",
+      "fleet": "Turkey Shoot",
+      "eventUrl": "https://dbsc.ie/2026/10/12/turkey-shoot-2026/",
+      "races": [
+        { "url": "https://dbsc.ie/wp-content/uploads/2026/10/Turkey-Shoot-Results-01-Nov.pdf", "date": "2026-11-01" },
+        { "url": "https://dbsc.ie/wp-content/uploads/2026/10/Turkey-Shoot-Results-08-Nov.pdf", "date": "2026-11-08" },
+        { "url": "https://dbsc.ie/wp-content/uploads/2026/10/Turkey-Shoot-Results-15-Nov.pdf", "date": "2026-11-15" },
+        { "url": "https://dbsc.ie/wp-content/uploads/2026/10/Turkey-Shoot-Results-29-Nov.pdf", "date": "2026-11-29" },
+        { "url": "https://dbsc.ie/wp-content/uploads/2026/10/Turkey-Shoot-Results-06-Dec.pdf", "date": "2026-12-06" }
+      ]
+    }
+  ]
+}

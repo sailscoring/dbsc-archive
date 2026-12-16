@@ -1,0 +1,86 @@
+                                           AIB DBSC TURKEY SHOOT 2023
+Class    : Turkey Shoot       Time of Start : 10:30:00    Date : 10 DECEMBER 2023
+Handicap : Mod.ECHO
+                                                         Number of Races Sailed =   5
+                                                         Discards applied       =   1                                                   Cumulative
+                                                                                                               Corre-  True               Results
+                                                                         ECHO           Time of   Elapsed       cted   Lapse    Points -----------
+Plc. ZFP Boat                 Sail No.                                   ECHO            Finish    Time         Time    on       This   Nett   Place
+                                                                                                                       Winner    Race   Points
+                                                                                    hh:mm:ss      hh:mm:ss   hh:mm:ss min/sec          -----------
+ 1      Calypso                   5643                                    0.840     11:29:05       0:59:05    0:49:38            1.00   106.00   26=
+ 2      Misfits                   3710                                    0.825     11:30:25       1:00:25    0:49:51   0:15     2.00   134.00   41=
+ 3      Prima Forte               4240                                    1.250     11:13:54       0:43:54    0:54:53   4:12     3.00    47.50     5
+ 4      Extreme Reality           6909                                    0.980     11:26:24       0:56:24    0:55:16   5:45     4.00    88.00   19
+ 5      Camira                    2474                                    0.915     11:31:47       1:01:47    0:56:32   7:32     5.00    63.50   11
+ 6      Valentina                 3721                                    1.325     11:12:50       0:42:50    0:56:45   5:22     6.00    47.00     4
+ 7      White Mischief            1242                                    1.295     11:14:07       0:44:07    0:57:08   5:47     7.00    36.00    1
+ 8      Riders on the Storm      53222                                    1.185     11:19:36       0:49:36    0:58:47   7:43     8.00    56.00     8=
+ 9      Blast on Chimaera         2160                                    1.295     11:15:56       0:45:56    0:59:29   7:36     9.00    48.00     6
+10      George 4                     8                                    1.115     11:24:49       0:54:49    1:01:07 10:18     10.00   126.50   39
+11      White Lotus               1333                                    1.065     11:27:27       0:57:27    1:01:11 10:51     11.00   140.00   43=
+12      Windjammer                2597                                    1.200     11:21:10       0:51:10    1:01:24   9:48    12.00    42.00    2
+13      RS Ireland                 291                                    1.155     11:23:15       0:53:15    1:01:30 10:17     13.00    81.00   16
+14      Little Rascal             1775                                    0.840     11:44:03       1:14:03    1:02:12 14:58     14.00   217.00   56
+15      Ram Jam                   1730                                    1.190     11:22:58       0:52:58    1:03:02 11:15     15.00    53.00    7
+16      Eleint                      35                                    0.935     11:37:43       1:07:43    1:03:19 14:38     16.00    59.00   10
+17      Boojum                    2112                                    1.065     11:30:48       1:00:48    1:04:45 14:12     17.00    82.00   17
+18      Ruff Justice               404                                    0.845     11:48:23       1:18:23    1:06:14 19:39     18.00   109.00   30
+19      Optique                   1725                                    1.415     11:18:44       0:48:44    1:08:57 13:39     19.00    46.00    3
+20      Loco                         7                                    0.855     11:52:23       1:22:23    1:10:26 24:20     20.00   125.00   36=
+        Jambon                       1                                    1.075     Retired                                     34.00   106.00   26=
+        Derry Girls                  2                                    1.115     Retired                                     34.00    74.50   12
+        Lady A                       4                                    1.015     Retired                                     34.00   100.50   22
+        George 5                     5                                    1.240     Retired                                     34.00   107.00   29
+        9                            9                                    1.105     Retired                                     34.00    95.00   21
+        Avalon                    1041                                    0.850     Retired                                     34.00   155.00   46
+        Dear Prudence             1095                                    1.145     Retired                                     34.00   126.00   38
+        Sirocco                   1254                                    0.795     Retired                                     34.00   116.00   31
+Chilawee            1596   0.860   Retired           34.00   106.00   26=
+Rajah               1685   0.980   Retired           34.00   120.00   32
+Marian Maid         1954   0.895   Retired           34.00   125.00   36=
+Sea Monkey         80085   0.855   Retired           34.00   102.00   24
+Hot Cookie          7536   1.175   Disqualified      75.00    77.00   14
+Kerry Kay             28   0.750   Did Not Compete   76.00   185.00   51
+Jay-Z                433   0.980   Did Not Compete   76.00   101.00   23
+Jambiya              605   1.045   Did Not Compete   76.00    90.50   20
+State O'Chassis      638   0.935   Did Not Compete   76.00   230.00   58
+Jamiroquai           743   0.900   Did Not Compete   76.00   238.00   64
+Taiscealai           851   0.805   Did Not Compete   76.00   124.00   33
+Joyride              995   0.945   Did Not Compete   76.00   301.00   72=
+Jump The Gun        1129   1.230   Did Not Compete   76.00   127.00   40
+Edenpark            1166   0.875   Did Not Compete   76.00   286.00   70
+The Great Escape    1217   0.815   Did Not Compete   76.00   156.00   47
+Mayfly              1241   0.850   Did Not Compete   76.00   197.00   53
+Jigsaw              1277   0.935   Did Not Compete   76.00   175.00   50
+Jitterbug           1303   1.125   Did Not Compete   76.00    78.00   15
+Ruth                1383   1.245   Did Not Compete   76.00   134.00   41=
+Vamoose             1569   0.750   Did Not Compete   76.00   278.00   69
+Sante               1633   0.835   Did Not Compete   76.00   237.00   62
+Baleal              1637   0.750   Did Not Compete   76.00   250.00   67
+Wolfe               1722   1.180   Did Not Compete   76.00    83.00   18
+Lazybones           1901   0.840   Did Not Compete   76.00   249.50   66
+Ocean Venture       1904   0.845   Did Not Compete   76.00   199.00   54
+Nuit St.Georges     1979   0.750   Did Not Compete   76.00   227.00   57
+Red Tape            2093   0.750   Did Not Compete   76.00   235.00   60=
+Wow                 2237   1.260   Did Not Compete   76.00   160.50   48
+Kudos               3311   0.825   Did Not Compete   76.00   124.50   34=
+Moxy                3370   1.025   Did Not Compete   76.00   301.00   72=
+Albireo             3435   0.980   Did Not Compete   76.00   161.00   49
+Just Jasmin         3506   0.920   Did Not Compete   76.00   186.00   52
+Venuesworld.com     3739   1.270   Did Not Compete   76.00    56.00    8=
+Peridot             5507   0.900   Did Not Compete   76.00   260.00   68
+Black Sheep         5795   0.900   Did Not Compete   76.00   237.50   63
+Wardance            7360   1.135   Did Not Compete   76.00   233.00   59
+Star Jay            7491   1.130   Did Not Compete   76.00   207.00   55
+Shearwater          7677   1.090   Did Not Compete   76.00   235.00   60=
+Kamikaze            8223   0.875   Did Not Compete   76.00   301.00   72=
+Indecision          9898   1.165   Did Not Compete   76.00    76.00   13
+Brizo              13778   0.840   Did Not Compete   76.00   124.50   34=
+Karukera           17195   0.820   Did Not Compete   76.00   288.00   71
+Dehliverance       28284   0.980   Did Not Compete   76.00   143.00   45
+Katanca            31310   0.960   Did Not Compete   76.00   102.50   25
+Lady Rowena        34218   0.920   Did Not Compete   76.00   140.00   43=
+Tongareva II       38059   0.750   Did Not Compete   76.00   243.00   65
+ROE & CO.
+
