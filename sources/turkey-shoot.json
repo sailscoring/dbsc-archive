@@ -1,5 +1,5 @@
 {
-  "_comment": "DBSC series scored with YR3 and published as PDFs on dbsc.ie, listed by hand. Each race's PDF is listed in race order with the race's date; `overall` is the season's overall sheet, where DBSC published one. See CLARIFICATIONS.md for the choice among re-uploaded files.",
+  "_comment": "The Turkey Shoot seasons published as PDFs on dbsc.ie, listed by hand: scored with YR3 unless `scoredWith` says otherwise. Each race's PDF is listed in race order with the race's date; `overall` is the season's overall sheet, where DBSC published one. See CLARIFICATIONS.md for the choice among re-uploaded files.",
   "series": [
     {
       "key": "dbsc-2023-turkey-shoot",
@@ -15,6 +15,22 @@
         { "url": "https://dbsc.ie/wp-content/uploads/2023/12/Turkey-Shoot-3rd-December-2023.doc-1.pdf", "date": "2023-12-03" },
         { "url": "https://dbsc.ie/wp-content/uploads/2023/12/Turkey-Shoot-10th-December-2023.doc-Amended.pdf", "date": "2023-12-10" }
       ]
+    },
+    {
+      "key": "dbsc-2024-turkey-shoot",
+      "season": "2024",
+      "name": "Turkey Shoot 2024",
+      "subPath": "turkey-shoot",
+      "fleet": "Turkey Shoot",
+      "scoredWith": "spreadsheet",
+      "races": [
+        { "url": "https://dbsc.ie/wp-content/uploads/2024/11/Turkey-Shoot-Results-3rd-Nov-2024.pdf", "date": "2024-11-03" },
+        { "url": "https://dbsc.ie/wp-content/uploads/2024/11/Turkey-Shoot-Results-10-Nov-2024.pdf", "date": "2024-11-10" },
+        { "url": "https://dbsc.ie/wp-content/uploads/2024/11/Turkey-Shoot-Results-2024.11.17-fc.pdf", "date": "2024-11-17" },
+        { "url": "https://dbsc.ie/wp-content/uploads/2024/12/Turkey-Shoot-Results-2024.12.01-1.pdf", "date": "2024-12-01" },
+        { "url": "https://dbsc.ie/wp-content/uploads/2024/12/Turkey-Shoot-Results-2024.12.15-1.pdf", "date": "2024-12-15" }
+      ],
+      "overall": "https://dbsc.ie/wp-content/uploads/2024/12/Turkey-Shoot-Overall-Results-2024.12.15-1-2.pdf"
     },
     {
       "key": "dbsc-2025-turkey-shoot",

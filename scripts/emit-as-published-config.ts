@@ -24,7 +24,7 @@ import { decodeCapture } from '../../sailscoring/lib/archive-kit/capture-encodin
 import { parseHalsailHtml, type HalsailPage } from '../../sailscoring/lib/archive-kit/halsail-html';
 import { parseHalsailLiveHtml } from '../../sailscoring/lib/archive-kit/halsail-live-html';
 
-import { readYr3Series, textPath, type Yr3Series } from './yr3-series';
+import { readTurkeyShootSeasons, textPath, type TurkeyShootSeason } from './turkey-shoot';
 
 /**
  * The public URL scheme reuses the reconstruction era's: one shared slug per
@@ -138,7 +138,7 @@ interface Catalog {
   classes: CatalogClass[];
 }
 
-type Source = 'halsail' | 'halsail-live' | 'yr3';
+type Source = 'halsail' | 'halsail-live' | 'yr3' | 'dbsc-spreadsheet';
 
 function sourceOf(catalog: Catalog): Source {
   return new URL(catalog.source).hostname === 'archive.halsail.com' ? 'halsail' : 'halsail-live';
@@ -346,7 +346,7 @@ function run(): number {
     }
   }
 
-  series.push(...readYr3Series().map(yr3ConfigSeries));
+  series.push(...readTurkeyShootSeasons().map(turkeyShootConfigSeries));
 
   // Paths are a per-year namespace shared by every class — a collision
   // across series would make the ingest reject the corpus.
@@ -413,10 +413,16 @@ function run(): number {
   return 0;
 }
 
-/** A series DBSC scored with YR3 and published as a PDF per race. */
-function yr3ConfigSeries(s: Yr3Series): ConfigSeries {
+/** A Turkey Shoot season: published as a PDF per race, scored with YR3 or,
+ *  in 2024, a spreadsheet. */
+function turkeyShootConfigSeries(s: TurkeyShootSeason): ConfigSeries {
   const dates = s.races.map((r) => r.date).sort();
-  const note = s.overall
+  const spreadsheet = s.scoredWith === 'spreadsheet';
+  if (spreadsheet && !s.overall) throw new Error(`${s.key}: a spreadsheet season needs its overall sheet`);
+  const note = spreadsheet
+    ? 'Scored with a spreadsheet, and first published by Dublin Bay Sailing Club as a' +
+      ' PDF for each race sailed, with an overall table at the end of the season.'
+    : s.overall
     ? 'Scored with YR3, and first published by Dublin Bay Sailing Club as a PDF' +
       ' for each race, with an overall table at the end of the season.'
     : 'Scored with YR3, and first published by Dublin Bay Sailing Club as a PDF' +
@@ -437,7 +443,7 @@ function yr3ConfigSeries(s: Yr3Series): ConfigSeries {
     ...(s.sponsors ? { sponsors: s.sponsors } : {}),
     startDate: dates[0],
     endDate: dates[dates.length - 1],
-    source: 'yr3',
+    source: spreadsheet ? 'dbsc-spreadsheet' : 'yr3',
     seriesNote: note,
     fleets: [
       {

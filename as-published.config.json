@@ -10011,6 +10011,48 @@
       ]
     },
     {
+      "key": "dbsc-2024-turkey-shoot",
+      "id": "e18c032a-9ce0-5259-97fd-258d30d0bf26",
+      "publishedSlug": "2024",
+      "name": "Turkey Shoot 2024",
+      "venue": "Dublin Bay",
+      "venueUrl": "https://www.dbsc.org",
+      "venueLogoUrl": "https://logos.sailscoring.ie/dbsc.png",
+      "startDate": "2024-11-03",
+      "endDate": "2024-12-15",
+      "source": "dbsc-spreadsheet",
+      "seriesNote": "Scored with a spreadsheet, and first published by Dublin Bay Sailing Club as a PDF for each race sailed, with an overall table at the end of the season.",
+      "fleets": [
+        {
+          "name": "Turkey Shoot",
+          "subPath": "turkey-shoot",
+          "races": [
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2024/11/Turkey-Shoot-Results-3rd-Nov-2024.txt",
+              "date": "2024-11-03"
+            },
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2024/11/Turkey-Shoot-Results-10-Nov-2024.txt",
+              "date": "2024-11-10"
+            },
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2024/11/Turkey-Shoot-Results-2024.11.17-fc.txt",
+              "date": "2024-11-17"
+            },
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2024/12/Turkey-Shoot-Results-2024.12.01-1.txt",
+              "date": "2024-12-01"
+            },
+            {
+              "file": "sources/dbsc.ie/wp-content/uploads/2024/12/Turkey-Shoot-Results-2024.12.15-1.txt",
+              "date": "2024-12-15"
+            }
+          ],
+          "overall": "sources/dbsc.ie/wp-content/uploads/2024/12/Turkey-Shoot-Overall-Results-2024.12.15-1-2.txt"
+        }
+      ]
+    },
+    {
       "key": "dbsc-2025-turkey-shoot",
       "id": "6ef6ec53-c3ed-58db-99f7-06048209c71a",
       "publishedSlug": "2025",

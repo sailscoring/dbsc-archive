@@ -7,7 +7,7 @@ covers the working conventions.
 ## What this repo is
 
 A data pipeline, not an application. It captures Dublin Bay Sailing Club's
-published HalSail results verbatim, and the Turkey Shoot's YR3 PDFs from
+published HalSail results verbatim, and the Turkey Shoot's PDFs from
 dbsc.ie, and emits the **as-published** ingest config (app ADR-010) that
 feeds them into Sail Scoring's `dbsc` workspace, where they are shown as
 published and never re-scored.
@@ -17,7 +17,7 @@ It is a sibling of `bray-archive`, `irish-sailing-archive`, `hyc-archive`,
 `bray-archive`, the other HalSail archive. Unlike Bray's hand-curated series
 list, DBSC's series are derived from HalSail's own class→series catalog:
 one series per (class, year), a page per HalSail series. The Turkey Shoot
-seasons are the exception, listed by hand in `sources/yr3-series.json`.
+seasons are the exception, listed by hand in `sources/turkey-shoot.json`.
 Domain background
 lives in the app repo under `../sailscoring/docs/`.
 
@@ -27,7 +27,7 @@ lives in the app repo under `../sailscoring/docs/`.
 pnpm install
 pnpm capture --year=2025          # a season on archive.halsail.com
 pnpm capture:live --year=2026     # a season still on halsail.com
-pnpm capture:yr3                  # the Turkey Shoot PDFs on dbsc.ie (needs pdftotext)
+pnpm capture:turkey-shoot         # the Turkey Shoot PDFs on dbsc.ie (needs pdftotext)
 pnpm emit-as-published            # catalogs + captures → as-published.config.json
 pnpm typecheck
 ```

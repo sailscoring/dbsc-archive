@@ -6,8 +6,8 @@ ADR-010): shown exactly as DBSC published them and never re-scored. They come
 from two places:
 
 - the summer series, from the club's [HalSail](https://halsail.com) pages;
-- the Turkey Shoot, a winter series scored with YR3 and published as a PDF
-  per race on [dbsc.ie](https://dbsc.ie).
+- the Turkey Shoot, a winter series scored with YR3 (in 2024, a
+  spreadsheet) and published as a PDF per race on [dbsc.ie](https://dbsc.ie).
 
 The published pages are at `app.sailscoring.ie/p/dbsc/<year>`: one page per
 class and HalSail series, e.g. `/p/dbsc/2025/thursday-overall/cruisers-0-irc`,
@@ -19,7 +19,7 @@ and the Turkey Shoot at `/p/dbsc/<year>/turkey-shoot`.
 |------|------------|
 | `sources/<year>/` | One season's captures. Each has a `catalog.json`, which lists every class and the HalSail series it is scored in, and `results/series-*.html`, one verbatim results page per (class × series). |
 | `sources/manifest.json`, `sources/_resultsets.html` | The archive's list of DBSC seasons. |
-| `sources/yr3-series.json` | The Turkey Shoot seasons, listed by hand: each race's PDF and date, and the overall sheet where there is one. |
+| `sources/turkey-shoot.json` | The Turkey Shoot seasons, listed by hand: each race's PDF and date, and the overall sheet where there is one. |
 | `sources/dbsc.ie/` | The Turkey Shoot PDFs, at their dbsc.ie paths, each with its text extracted beside it (`.txt`). |
 | `as-published.config.json` | Emitted from the catalogs and captures; the input to the app's `archive-generate`. |
 | `as-published-race-results.json` | The series that publish as a race result rather than a standings table, chosen by hand. |
@@ -34,14 +34,14 @@ and the Turkey Shoot at `/p/dbsc/<year>/turkey-shoot`.
 pnpm install
 pnpm capture --year=2025          # a season on archive.halsail.com
 pnpm capture:live --year=2026     # a season still on halsail.com
-pnpm capture:yr3                  # the Turkey Shoot PDFs on dbsc.ie
+pnpm capture:turkey-shoot         # the Turkey Shoot PDFs on dbsc.ie
 pnpm emit-as-published            # catalogs + captures → as-published.config.json
 pnpm typecheck
 ```
 
 The captures are single-threaded with 0.75 s between requests, and reuse any
-file already on disk. `capture:yr3` extracts each PDF's text with poppler's
-`pdftotext -layout` (package `poppler-utils`); nothing else needs it.
+file already on disk. `capture:turkey-shoot` extracts each PDF's text with
+poppler's `pdftotext -layout` (package `poppler-utils`); nothing else needs it.
 
 ## The pipeline
 
@@ -51,8 +51,8 @@ file already on disk. `capture:yr3` extracts each PDF's text with poppler's
    before it reached the archive (`pnpm capture:live`). Either
    way, the capture writes `sources/<year>/catalog.json` and one results page
    per (class × series). `SOURCES.md` describes both sites' endpoints. The
-   Turkey Shoot PDFs listed in `sources/yr3-series.json` are fetched with
-   their text extracted (`pnpm capture:yr3`).
+   Turkey Shoot PDFs listed in `sources/turkey-shoot.json` are fetched with
+   their text extracted (`pnpm capture:turkey-shoot`).
 2. **Emit.** `pnpm emit-as-published` turns each (class, year) into one
    as-published series, with a page for each HalSail series that class is
    scored in ("Thursday Overall", "Thursday Series A", …). Each series is
@@ -103,7 +103,7 @@ The Turkey Shoot, from dbsc.ie:
 |--------|------:|-----------|
 | 2026 | 5 so far | put together from the race sheets; 13 December not yet published |
 | 2025 | 4 | DBSC's overall sheet |
-| 2024 | — | not ingested: published from a spreadsheet, not YR3 |
+| 2024 | 5 (and 2 cancelled) | DBSC's overall sheet; scored with a spreadsheet, not YR3 |
 | 2023 | 5 | put together from the race sheets |
 
 No competitor-identity manifest yet.
@@ -136,7 +136,7 @@ This repository contains three kinds of material, licensed separately:
 
 - **Code** — `scripts/`: [MIT](LICENSE).
 - **Normalised data & docs** — `sources/**/catalog.json`,
-  `sources/manifest.json`, `sources/yr3-series.json`, `yearbook/`,
+  `sources/manifest.json`, `sources/turkey-shoot.json`, `yearbook/`,
   `README.md`, `SOURCES.md`:
   [CC0 1.0](LICENSE-DATA) (public-domain dedication). These are extractions
   of published facts (series names, keys, structure, trophy winners), and

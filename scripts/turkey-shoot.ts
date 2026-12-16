@@ -1,12 +1,12 @@
 /**
- * The hand-written list of DBSC series scored with YR3 and published as PDFs
- * on dbsc.ie (`sources/yr3-series.json`), and where each PDF's capture lives.
+ * The hand-written list of Turkey Shoot seasons published as PDFs on dbsc.ie
+ * (`sources/turkey-shoot.json`), and where each PDF's capture lives.
  */
 
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-export interface Yr3Series {
+export interface TurkeyShootSeason {
   /** Permanent: the series id is minted from it. */
   key: string;
   season: string;
@@ -16,6 +16,9 @@ export interface Yr3Series {
   /** The page's name: the YR3 class ("Class : Turkey Shoot"). Permanent —
    *  the fleet's id is minted from it. */
   fleet: string;
+  /** What printed the PDFs: YR3, or — in 2024 only — a spreadsheet. YR3
+   *  when omitted. */
+  scoredWith?: 'yr3' | 'spreadsheet';
   eventUrl?: string;
   sponsors?: Array<{ name: string }>;
   races: Array<{ url: string; date: string }>;
@@ -24,10 +27,10 @@ export interface Yr3Series {
 
 export const SOURCES_DIR = join(__dirname, '..', 'sources');
 
-export function readYr3Series(): Yr3Series[] {
+export function readTurkeyShootSeasons(): TurkeyShootSeason[] {
   return (
-    JSON.parse(readFileSync(join(SOURCES_DIR, 'yr3-series.json'), 'utf8')) as {
-      series: Yr3Series[];
+    JSON.parse(readFileSync(join(SOURCES_DIR, 'turkey-shoot.json'), 'utf8')) as {
+      series: TurkeyShootSeason[];
     }
   ).series;
 }

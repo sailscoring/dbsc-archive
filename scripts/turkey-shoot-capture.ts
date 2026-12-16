@@ -1,13 +1,14 @@
 /**
- * `pnpm capture:yr3` — fetch every PDF listed in `sources/yr3-series.json`
- * and extract its text beside it.
+ * `pnpm capture:turkey-shoot` — fetch every PDF listed in
+ * `sources/turkey-shoot.json` and extract its text beside it.
  *
- *   pnpm capture:yr3              # skip files already on disk
- *   pnpm capture:yr3 --refresh    # re-fetch and re-extract everything
+ *   pnpm capture:turkey-shoot              # skip files already on disk
+ *   pnpm capture:turkey-shoot --refresh    # re-fetch and re-extract everything
  *
- * DBSC publishes its YR3 results as PDFs: YR3's text output, pasted into a
- * document. The PDF is kept verbatim; the text beside it is what the app's
- * YR3 parser reads, extracted with poppler's `pdftotext -layout` (install
+ * DBSC publishes its Turkey Shoot results as PDFs: YR3's text output pasted
+ * into a document, or in 2024 a spreadsheet printed to PDF. The PDF is kept
+ * verbatim; the text beside it is what the app's parsers read, extracted
+ * with poppler's `pdftotext -layout` (install
  * `poppler-utils`). Only the capture needs poppler — the generator reads the
  * committed text.
  *
@@ -18,7 +19,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 
-import { SOURCES_DIR, pdfPath, readYr3Series, textPath } from './yr3-series';
+import { SOURCES_DIR, pdfPath, readTurkeyShootSeasons, textPath } from './turkey-shoot';
 
 const DELAY_MS = 750;
 const HEADERS = { 'User-Agent': 'Mozilla/5.0 (sailscoring dbsc-archive capture)' };
@@ -27,7 +28,7 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 async function main(): Promise<void> {
   const refresh = process.argv.includes('--refresh');
-  const urls = readYr3Series().flatMap((s) => [
+  const urls = readTurkeyShootSeasons().flatMap((s) => [
     ...s.races.map((r) => r.url),
     ...(s.overall ? [s.overall] : []),
   ]);

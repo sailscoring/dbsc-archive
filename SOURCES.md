@@ -79,16 +79,21 @@ race's results as a PDF on the event's page on dbsc.ie (for 2026,
 printout pasted into a Word document, so it has a real text layer. 2025 adds
 an overall sheet ("OVERALLS") at the end of the season.
 
+2024 was scored with a spreadsheet instead, each sheet printed from Excel to
+PDF: a sheet per race sailed, and an overall sheet ("OverAll Results") at the
+end of the season. Races 4 and 6 were cancelled; they have a column on the
+overall sheet, and no race sheet.
+
 The PDFs were found through the site's media library,
 `GET /wp-json/wp/v2/media?search=turkey`. It holds Turkey Shoot results for
-2023 onwards; 2024's are a spreadsheet's printout, not YR3's, and are not
-ingested. Several results were uploaded more than once: which copy is used,
-and why, is in `CLARIFICATIONS.md`.
+2023 onwards. Several results were uploaded more than once: which copy is
+used, and why, is in `CLARIFICATIONS.md`.
 
-`scripts/yr3-capture.ts` fetches the PDFs listed in `sources/yr3-series.json`
-to `sources/dbsc.ie/wp-content/uploads/...`, mirroring their URLs, and writes
-the text beside each (`pdftotext -layout`, poppler 26.08). The app's YR3
-parser reads the text; the PDF is kept as the source of record.
+`scripts/turkey-shoot-capture.ts` fetches the PDFs listed in
+`sources/turkey-shoot.json` to `sources/dbsc.ie/wp-content/uploads/...`,
+mirroring their URLs, and writes the text beside each (`pdftotext -layout`,
+poppler 26.08). The app's parsers — one for YR3's printouts, one for the 2024
+spreadsheet's — read the text; the PDF is kept as the source of record.
 
 ## DBSC Yearbook (trophy winners)
 

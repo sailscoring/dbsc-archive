@@ -6,7 +6,7 @@
   "scripts": {
     "capture": "tsx scripts/halsail-archive-fetch.ts",
     "capture:live": "tsx scripts/halsail-live-capture.ts",
-    "capture:yr3": "tsx scripts/yr3-capture.ts",
+    "capture:turkey-shoot": "tsx scripts/turkey-shoot-capture.ts",
     "emit-as-published": "tsx scripts/emit-as-published-config.ts",
     "typecheck": "tsc --noEmit"
   },

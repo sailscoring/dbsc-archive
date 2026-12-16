@@ -50,10 +50,10 @@ and says so.
 
 *Verified*: the captured page.
 
-### E. Which Turkey Shoot uploads are used (2023, 2025, 2026)
+### E. Which Turkey Shoot uploads are used (2023–2026)
 
 Several Turkey Shoot results were uploaded to dbsc.ie more than once
-(`sources/yr3-series.json` lists the copy used):
+(`sources/turkey-shoot.json` lists the copy used):
 
 - 2023, 5 November: `Turkey-Shoot-Results-Week-one.pdf` (7 November) and
   `Turkey-Shoot-Results-5th-November-2023.pdf` (21 November) have the same
@@ -63,6 +63,10 @@ Several Turkey Shoot results were uploaded to dbsc.ie more than once
 - 2023, 10 December: a `Provisional` sheet (13 December) and an `Amended`
   one (15 December), each twice. The amended sheet is used: it adds a
   disqualification and changes the places that follow from it.
+- 2024, 3 and 17 November: each race sheet was uploaded twice, as
+  byte-identical files (`…-1.pdf`); the first is used. The overall sheets
+  of 10 and 17 November, part-way through the season, are not used: the
+  overall sheet of 15 December, uploaded once, is.
 - 2025: one upload a race, and the overall sheet of 20 December.
 - 2026: one upload a race. No results were posted for 22 November, nor yet
   for 13 December.
@@ -95,7 +99,7 @@ prints it, with points, for boats missing from a race sheet).
 Each sheet is shown as printed; where they disagree, nothing is reconciled.
 
 - The headers of 15 November and 6 December 2026 are dated 2019. The race
-  dates come from `sources/yr3-series.json`, and the generator checks only
+  dates come from `sources/turkey-shoot.json`, and the generator checks only
   the printed day and month against them.
 - Two boats' sail numbers were corrected during 2025 (George 3, 311 then
   131; Jay Z, 443 then 433), and one boat's name changes spelling in 2023
@@ -106,6 +110,15 @@ Each sheet is shown as printed; where they disagree, nothing is reconciled.
 - 2025: the overall sheet breaks most ties in the series places (George 3 11,
   Re Quest 12, both on 91 points), where the 7 December sheet's cumulative
   place shows them tied (11=).
+- 2024, race 3: the race sheet places Aurelia 60th with 60 points, as does
+  the overall sheet of 17 November. The final overall sheet gives Aurelia 35
+  points for that race, and every boat the race sheet places 35th to 59th one
+  point more. A correction after 17 November — redress, or a corrected time —
+  that the race sheet was never re-issued for.
+- 2024, race 1: The Den is not on the race sheet; the overall sheet scores it
+  DNC (63 points).
+- 2024, race 7: Derry Girls's row (DNF) is printed twice on the race sheet;
+  it is shown twice.
 
 *Verified*: the sheets' text.
 
