@@ -1,0 +1,1349 @@
+{
+  "name": "DBSC Summer Series 2026",
+  "year": "2026",
+  "source": "https://halsail.com",
+  "shellSeriesId": "95476",
+  "fetchedAt": "2026-12-16T09:47:56.074Z",
+  "counts": {
+    "classes": 45,
+    "pairs": 213,
+    "distinctSeriesNames": 15
+  },
+  "classes": [
+    {
+      "key": "31845",
+      "name": "Beneteau 211 Echo (Sat)",
+      "series": [
+        {
+          "key": "95479",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95479.html"
+        },
+        {
+          "key": "98895",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-98895.html"
+        },
+        {
+          "key": "98896",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-98896.html"
+        }
+      ]
+    },
+    {
+      "key": "31846",
+      "name": "Beneteau 211 Echo (Thu)",
+      "series": [
+        {
+          "key": "95480",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95480.html"
+        },
+        {
+          "key": "98899",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-98899.html"
+        },
+        {
+          "key": "98900",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-98900.html"
+        }
+      ]
+    },
+    {
+      "key": "31847",
+      "name": "Beneteau 211 Echo (Tue)",
+      "series": [
+        {
+          "key": "95481",
+          "name": "Tuesday Overall",
+          "resultsPath": "results/series-95481.html"
+        }
+      ]
+    },
+    {
+      "key": "31848",
+      "name": "Beneteau 211 Scratch",
+      "series": [
+        {
+          "key": "95477",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95477.html"
+        },
+        {
+          "key": "98903",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-98903.html"
+        },
+        {
+          "key": "99251",
+          "name": "Combined Thursday & Saturday",
+          "resultsPath": "results/series-99251.html"
+        },
+        {
+          "key": "95476",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95476.html"
+        },
+        {
+          "key": "98901",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-98901.html"
+        },
+        {
+          "key": "95478",
+          "name": "Tuesday Overall",
+          "resultsPath": "results/series-95478.html"
+        },
+        {
+          "key": "98904",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-98904.html"
+        },
+        {
+          "key": "98902",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-98902.html"
+        }
+      ]
+    },
+    {
+      "key": "31850",
+      "name": "Beneteau 31.7 Echo (Sat)",
+      "series": [
+        {
+          "key": "95470",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95470.html"
+        },
+        {
+          "key": "98905",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-98905.html"
+        },
+        {
+          "key": "98906",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-98906.html"
+        }
+      ]
+    },
+    {
+      "key": "31851",
+      "name": "Beneteau 31.7 Echo (Thu)",
+      "series": [
+        {
+          "key": "95471",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95471.html"
+        },
+        {
+          "key": "98907",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-98907.html"
+        },
+        {
+          "key": "98908",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-98908.html"
+        }
+      ]
+    },
+    {
+      "key": "31852",
+      "name": "Beneteau 31.7 Scratch",
+      "series": [
+        {
+          "key": "95469",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95469.html"
+        },
+        {
+          "key": "98910",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-98910.html"
+        },
+        {
+          "key": "95468",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95468.html"
+        },
+        {
+          "key": "98911",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-98911.html"
+        },
+        {
+          "key": "98909",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-98909.html"
+        },
+        {
+          "key": "98912",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-98912.html"
+        }
+      ]
+    },
+    {
+      "key": "31880",
+      "name": "Combined Cruisers (Tue)",
+      "series": [
+        {
+          "key": "95502",
+          "name": "2026 Summer Series",
+          "resultsPath": "results/series-95502.html"
+        }
+      ]
+    },
+    {
+      "key": "31854",
+      "name": "Cruisers 0 Echo (Sat)",
+      "series": [
+        {
+          "key": "95444",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95444.html"
+        },
+        {
+          "key": "98913",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-98913.html"
+        },
+        {
+          "key": "98914",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-98914.html"
+        }
+      ]
+    },
+    {
+      "key": "31855",
+      "name": "Cruisers 0 Echo (Thu)",
+      "series": [
+        {
+          "key": "95445",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95445.html"
+        },
+        {
+          "key": "98915",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-98915.html"
+        },
+        {
+          "key": "98916",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-98916.html"
+        }
+      ]
+    },
+    {
+      "key": "31856",
+      "name": "Cruisers 0 IRC",
+      "series": [
+        {
+          "key": "95446",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95446.html"
+        },
+        {
+          "key": "98918",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-98918.html"
+        },
+        {
+          "key": "95443",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95443.html"
+        },
+        {
+          "key": "98919",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-98919.html"
+        },
+        {
+          "key": "98917",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-98917.html"
+        },
+        {
+          "key": "98920",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-98920.html"
+        }
+      ]
+    },
+    {
+      "key": "31858",
+      "name": "Cruisers 1 - J109",
+      "series": [
+        {
+          "key": "95454",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95454.html"
+        },
+        {
+          "key": "98923",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-98923.html"
+        },
+        {
+          "key": "99249",
+          "name": "Combined Thursday & Saturday",
+          "resultsPath": "results/series-99249.html"
+        },
+        {
+          "key": "95453",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95453.html"
+        },
+        {
+          "key": "98921",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-98921.html"
+        },
+        {
+          "key": "98924",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-98924.html"
+        },
+        {
+          "key": "98922",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-98922.html"
+        }
+      ]
+    },
+    {
+      "key": "31859",
+      "name": "Cruisers 1 Echo (Sat)",
+      "series": [
+        {
+          "key": "95451",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95451.html"
+        },
+        {
+          "key": "98925",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-98925.html"
+        },
+        {
+          "key": "98926",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-98926.html"
+        }
+      ]
+    },
+    {
+      "key": "31860",
+      "name": "Cruisers 1 Echo (Thu)",
+      "series": [
+        {
+          "key": "95452",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95452.html"
+        },
+        {
+          "key": "98927",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-98927.html"
+        },
+        {
+          "key": "98928",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-98928.html"
+        }
+      ]
+    },
+    {
+      "key": "31861",
+      "name": "Cruisers 1 IRC",
+      "series": [
+        {
+          "key": "95450",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95450.html"
+        },
+        {
+          "key": "98930",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-98930.html"
+        },
+        {
+          "key": "95449",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95449.html"
+        },
+        {
+          "key": "98931",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-98931.html"
+        },
+        {
+          "key": "98929",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-98929.html"
+        },
+        {
+          "key": "98932",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-98932.html"
+        }
+      ]
+    },
+    {
+      "key": "31863",
+      "name": "Cruisers 2 - Sigma33",
+      "series": [
+        {
+          "key": "95462",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95462.html"
+        },
+        {
+          "key": "98941",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-98941.html"
+        },
+        {
+          "key": "95461",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95461.html"
+        },
+        {
+          "key": "98939",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-98939.html"
+        },
+        {
+          "key": "98942",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-98942.html"
+        },
+        {
+          "key": "98940",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-98940.html"
+        }
+      ]
+    },
+    {
+      "key": "31864",
+      "name": "Cruisers 2 Echo (Sat)",
+      "series": [
+        {
+          "key": "95459",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95459.html"
+        },
+        {
+          "key": "98936",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-98936.html"
+        },
+        {
+          "key": "98935",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-98935.html"
+        }
+      ]
+    },
+    {
+      "key": "31866",
+      "name": "Cruisers 2 Echo (Thu)",
+      "series": [
+        {
+          "key": "95460",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95460.html"
+        },
+        {
+          "key": "98937",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-98937.html"
+        },
+        {
+          "key": "98938",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-98938.html"
+        }
+      ]
+    },
+    {
+      "key": "31867",
+      "name": "Cruisers 2 IRC",
+      "series": [
+        {
+          "key": "95458",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95458.html"
+        },
+        {
+          "key": "99246",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-99246.html"
+        },
+        {
+          "key": "99250",
+          "name": "Combined Thursday & Saturday",
+          "resultsPath": "results/series-99250.html"
+        },
+        {
+          "key": "95457",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95457.html"
+        },
+        {
+          "key": "98933",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-98933.html"
+        },
+        {
+          "key": "99248",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-99248.html"
+        },
+        {
+          "key": "98934",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-98934.html"
+        }
+      ]
+    },
+    {
+      "key": "31869",
+      "name": "Cruisers 3 Echo (Sat)",
+      "series": [
+        {
+          "key": "95465",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95465.html"
+        },
+        {
+          "key": "98943",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-98943.html"
+        },
+        {
+          "key": "98944",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-98944.html"
+        }
+      ]
+    },
+    {
+      "key": "31870",
+      "name": "Cruisers 3 Echo (Thu)",
+      "series": [
+        {
+          "key": "95466",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95466.html"
+        },
+        {
+          "key": "98945",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-98945.html"
+        },
+        {
+          "key": "98946",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-98946.html"
+        }
+      ]
+    },
+    {
+      "key": "31871",
+      "name": "Cruisers 3 Echo (Tue)",
+      "series": [
+        {
+          "key": "95467",
+          "name": "Tuesday Overall",
+          "resultsPath": "results/series-95467.html"
+        }
+      ]
+    },
+    {
+      "key": "31874",
+      "name": "Cruisers 4-5A NS VPRS",
+      "series": [
+        {
+          "key": "95884",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95884.html"
+        },
+        {
+          "key": "99240",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-99240.html"
+        },
+        {
+          "key": "95883",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95883.html"
+        },
+        {
+          "key": "99238",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99238.html"
+        },
+        {
+          "key": "99241",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-99241.html"
+        },
+        {
+          "key": "99239",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99239.html"
+        }
+      ]
+    },
+    {
+      "key": "31875",
+      "name": "Cruisers 4-5B NS VPRS",
+      "series": [
+        {
+          "key": "95886",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95886.html"
+        },
+        {
+          "key": "99244",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-99244.html"
+        },
+        {
+          "key": "95885",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95885.html"
+        },
+        {
+          "key": "99242",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99242.html"
+        },
+        {
+          "key": "99245",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-99245.html"
+        },
+        {
+          "key": "99243",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99243.html"
+        }
+      ]
+    },
+    {
+      "key": "31876",
+      "name": "Cruisers 5A Echo (Sat)",
+      "series": [
+        {
+          "key": "95472",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95472.html"
+        },
+        {
+          "key": "99230",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99230.html"
+        },
+        {
+          "key": "99231",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99231.html"
+        }
+      ]
+    },
+    {
+      "key": "31877",
+      "name": "Cruisers 5A Echo (Thu)",
+      "series": [
+        {
+          "key": "95473",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95473.html"
+        },
+        {
+          "key": "99232",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-99232.html"
+        },
+        {
+          "key": "99233",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-99233.html"
+        }
+      ]
+    },
+    {
+      "key": "31878",
+      "name": "Cruisers 5B Echo (Sat)",
+      "series": [
+        {
+          "key": "95474",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95474.html"
+        },
+        {
+          "key": "99234",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99234.html"
+        },
+        {
+          "key": "99235",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99235.html"
+        }
+      ]
+    },
+    {
+      "key": "31879",
+      "name": "Cruisers 5B Echo (Thu)",
+      "series": [
+        {
+          "key": "95475",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95475.html"
+        },
+        {
+          "key": "99236",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-99236.html"
+        },
+        {
+          "key": "99237",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-99237.html"
+        }
+      ]
+    },
+    {
+      "key": "31883",
+      "name": "Dragon",
+      "series": [
+        {
+          "key": "95482",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95482.html"
+        },
+        {
+          "key": "99171",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99171.html"
+        },
+        {
+          "key": "99252",
+          "name": "Combined Thursday & Saturday",
+          "resultsPath": "results/series-99252.html"
+        },
+        {
+          "key": "95483",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95483.html"
+        },
+        {
+          "key": "99173",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-99173.html"
+        },
+        {
+          "key": "99175",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-99175.html"
+        },
+        {
+          "key": "99172",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99172.html"
+        }
+      ]
+    },
+    {
+      "key": "31884",
+      "name": "Dublin Bay 21",
+      "series": [
+        {
+          "key": "95511",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95511.html"
+        },
+        {
+          "key": "99176",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99176.html"
+        },
+        {
+          "key": "95517",
+          "name": "Tuesday Overall",
+          "resultsPath": "results/series-95517.html"
+        },
+        {
+          "key": "99177",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99177.html"
+        }
+      ]
+    },
+    {
+      "key": "31894",
+      "name": "Fireball",
+      "series": [
+        {
+          "key": "95587",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95587.html"
+        },
+        {
+          "key": "99178",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99178.html"
+        },
+        {
+          "key": "95586",
+          "name": "Tuesday Overall",
+          "resultsPath": "results/series-95586.html"
+        },
+        {
+          "key": "99180",
+          "name": "Tuesday Series A",
+          "resultsPath": "results/series-99180.html"
+        },
+        {
+          "key": "99181",
+          "name": "Tuesday Series B",
+          "resultsPath": "results/series-99181.html"
+        },
+        {
+          "key": "99182",
+          "name": "Tuesday Series C",
+          "resultsPath": "results/series-99182.html"
+        },
+        {
+          "key": "99179",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99179.html"
+        }
+      ]
+    },
+    {
+      "key": "31885",
+      "name": "Flying Fifteen",
+      "series": [
+        {
+          "key": "95486",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95486.html"
+        },
+        {
+          "key": "99183",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-99183.html"
+        },
+        {
+          "key": "95485",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95485.html"
+        },
+        {
+          "key": "99185",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99185.html"
+        },
+        {
+          "key": "95509",
+          "name": "Tuesday Overall",
+          "resultsPath": "results/series-95509.html"
+        },
+        {
+          "key": "99184",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-99184.html"
+        },
+        {
+          "key": "99186",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99186.html"
+        }
+      ]
+    },
+    {
+      "key": "32082",
+      "name": "Glen",
+      "series": [
+        {
+          "key": "95500",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95500.html"
+        },
+        {
+          "key": "99189",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-99189.html"
+        },
+        {
+          "key": "99253",
+          "name": "Combined Thursday & Saturday",
+          "resultsPath": "results/series-99253.html"
+        },
+        {
+          "key": "95499",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95499.html"
+        },
+        {
+          "key": "99187",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99187.html"
+        },
+        {
+          "key": "95501",
+          "name": "Tuesday Overall",
+          "resultsPath": "results/series-95501.html"
+        },
+        {
+          "key": "99190",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-99190.html"
+        },
+        {
+          "key": "99188",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99188.html"
+        }
+      ]
+    },
+    {
+      "key": "31886",
+      "name": "Glen-Mermaid PY",
+      "series": [
+        {
+          "key": "95497",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95497.html"
+        },
+        {
+          "key": "95496",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95496.html"
+        },
+        {
+          "key": "95498",
+          "name": "Tuesday Overall",
+          "resultsPath": "results/series-95498.html"
+        }
+      ]
+    },
+    {
+      "key": "31895",
+      "name": "IDRA 14",
+      "series": [
+        {
+          "key": "95589",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95589.html"
+        },
+        {
+          "key": "95588",
+          "name": "Tuesday Overall",
+          "resultsPath": "results/series-95588.html"
+        },
+        {
+          "key": "99191",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99191.html"
+        },
+        {
+          "key": "99193",
+          "name": "Tuesday Series A",
+          "resultsPath": "results/series-99193.html"
+        },
+        {
+          "key": "99194",
+          "name": "Tuesday Series B",
+          "resultsPath": "results/series-99194.html"
+        },
+        {
+          "key": "99195",
+          "name": "Tuesday Series C",
+          "resultsPath": "results/series-99195.html"
+        },
+        {
+          "key": "99192",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99192.html"
+        }
+      ]
+    },
+    {
+      "key": "31898",
+      "name": "ILCA 6",
+      "series": [
+        {
+          "key": "95598",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95598.html"
+        },
+        {
+          "key": "99196",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99196.html"
+        },
+        {
+          "key": "95596",
+          "name": "Tuesday Overall",
+          "resultsPath": "results/series-95596.html"
+        },
+        {
+          "key": "99198",
+          "name": "Tuesday Series A",
+          "resultsPath": "results/series-99198.html"
+        },
+        {
+          "key": "99199",
+          "name": "Tuesday Series B",
+          "resultsPath": "results/series-99199.html"
+        },
+        {
+          "key": "99200",
+          "name": "Tuesday Series C",
+          "resultsPath": "results/series-99200.html"
+        },
+        {
+          "key": "99197",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99197.html"
+        }
+      ]
+    },
+    {
+      "key": "31897",
+      "name": "ILCA 7",
+      "series": [
+        {
+          "key": "95602",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95602.html"
+        },
+        {
+          "key": "99201",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99201.html"
+        },
+        {
+          "key": "95600",
+          "name": "Tuesday Overall",
+          "resultsPath": "results/series-95600.html"
+        },
+        {
+          "key": "99203",
+          "name": "Tuesday Series A",
+          "resultsPath": "results/series-99203.html"
+        },
+        {
+          "key": "99204",
+          "name": "Tuesday Series B",
+          "resultsPath": "results/series-99204.html"
+        },
+        {
+          "key": "99205",
+          "name": "Tuesday Series C",
+          "resultsPath": "results/series-99205.html"
+        },
+        {
+          "key": "99202",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99202.html"
+        }
+      ]
+    },
+    {
+      "key": "34043",
+      "name": "J 80",
+      "series": [
+        {
+          "key": "95875",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95875.html"
+        },
+        {
+          "key": "99223",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99223.html"
+        },
+        {
+          "key": "95877",
+          "name": "Tuesday Overall",
+          "resultsPath": "results/series-95877.html"
+        },
+        {
+          "key": "95876",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95876.html"
+        },
+        {
+          "key": "99225",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-99225.html"
+        },
+        {
+          "key": "99226",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-99226.html"
+        },
+        {
+          "key": "99224",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99224.html"
+        }
+      ]
+    },
+    {
+      "key": "31896",
+      "name": "PY Class",
+      "series": [
+        {
+          "key": "95594",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95594.html"
+        },
+        {
+          "key": "99206",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99206.html"
+        },
+        {
+          "key": "95592",
+          "name": "Tuesday Overall",
+          "resultsPath": "results/series-95592.html"
+        },
+        {
+          "key": "99208",
+          "name": "Tuesday Series A",
+          "resultsPath": "results/series-99208.html"
+        },
+        {
+          "key": "99209",
+          "name": "Tuesday Series B",
+          "resultsPath": "results/series-99209.html"
+        },
+        {
+          "key": "99210",
+          "name": "Tuesday Series C",
+          "resultsPath": "results/series-99210.html"
+        },
+        {
+          "key": "99207",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99207.html"
+        }
+      ]
+    },
+    {
+      "key": "31887",
+      "name": "Ruffian 23",
+      "series": [
+        {
+          "key": "95488",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95488.html"
+        },
+        {
+          "key": "97651",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-97651.html"
+        },
+        {
+          "key": "99255",
+          "name": "Combined Thursday & Saturday",
+          "resultsPath": "results/series-99255.html"
+        },
+        {
+          "key": "95487",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95487.html"
+        },
+        {
+          "key": "97649",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-97649.html"
+        },
+        {
+          "key": "95510",
+          "name": "Tuesday Overall",
+          "resultsPath": "results/series-95510.html"
+        },
+        {
+          "key": "97652",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-97652.html"
+        },
+        {
+          "key": "97650",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-97650.html"
+        }
+      ]
+    },
+    {
+      "key": "31888",
+      "name": "SB20",
+      "series": [
+        {
+          "key": "95490",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95490.html"
+        },
+        {
+          "key": "99213",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-99213.html"
+        },
+        {
+          "key": "95489",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95489.html"
+        },
+        {
+          "key": "99211",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99211.html"
+        },
+        {
+          "key": "99214",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-99214.html"
+        },
+        {
+          "key": "99212",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99212.html"
+        }
+      ]
+    },
+    {
+      "key": "31889",
+      "name": "Shipman",
+      "series": [
+        {
+          "key": "95492",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95492.html"
+        },
+        {
+          "key": "99217",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-99217.html"
+        },
+        {
+          "key": "99256",
+          "name": "Combined Thursday & Saturday",
+          "resultsPath": "results/series-99256.html"
+        },
+        {
+          "key": "95491",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95491.html"
+        },
+        {
+          "key": "99215",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99215.html"
+        },
+        {
+          "key": "99218",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-99218.html"
+        },
+        {
+          "key": "99216",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99216.html"
+        }
+      ]
+    },
+    {
+      "key": "31890",
+      "name": "Sportsboats",
+      "series": [
+        {
+          "key": "95495",
+          "name": "Thursday Overall",
+          "resultsPath": "results/series-95495.html"
+        },
+        {
+          "key": "99221",
+          "name": "Thursday Series A",
+          "resultsPath": "results/series-99221.html"
+        },
+        {
+          "key": "95494",
+          "name": "Saturday Overall",
+          "resultsPath": "results/series-95494.html"
+        },
+        {
+          "key": "99219",
+          "name": "Saturday Series A",
+          "resultsPath": "results/series-99219.html"
+        },
+        {
+          "key": "95507",
+          "name": "Tuesday Overall",
+          "resultsPath": "results/series-95507.html"
+        },
+        {
+          "key": "99222",
+          "name": "Thursday Series B",
+          "resultsPath": "results/series-99222.html"
+        },
+        {
+          "key": "99220",
+          "name": "Saturday Series B",
+          "resultsPath": "results/series-99220.html"
+        }
+      ]
+    },
+    {
+      "key": "31892",
+      "name": "Water Wag",
+      "series": [
+        {
+          "key": "95516",
+          "name": "2026 Summer Series",
+          "resultsPath": "results/series-95516.html"
+        },
+        {
+          "key": "99227",
+          "name": "Wednesday Series A",
+          "resultsPath": "results/series-99227.html"
+        },
+        {
+          "key": "99228",
+          "name": "Wednesday Series B",
+          "resultsPath": "results/series-99228.html"
+        },
+        {
+          "key": "99229",
+          "name": "Wednesday Series C",
+          "resultsPath": "results/series-99229.html"
+        }
+      ]
+    },
+    {
+      "key": "31882",
+      "name": "Women on the Water (Tue)",
+      "series": [
+        {
+          "key": "95505",
+          "name": "Tuesday Overall",
+          "resultsPath": "results/series-95505.html"
+        }
+      ]
+    }
+  ]
+}

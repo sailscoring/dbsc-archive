@@ -5,11 +5,14 @@
   "description": "DBSC HalSail results captured and ingested as published into Sail Scoring",
   "scripts": {
     "capture": "tsx scripts/halsail-archive-fetch.ts",
-    "typecheck": "tsc --noEmit",
-    "emit-as-published": "tsx scripts/emit-as-published-config.ts"
+    "capture:live": "tsx scripts/halsail-live-capture.ts",
+    "emit-as-published": "tsx scripts/emit-as-published-config.ts",
+    "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
+    "@types/jsdom": "^21",
     "@types/node": "^24.0.0",
+    "jsdom": "^29.1.0",
     "tsx": "^4.22.4",
     "typescript": "^5.9.2"
   }
