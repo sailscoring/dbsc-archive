@@ -1,12 +1,21 @@
 # Sources
 
-All captures come from DBSC's published results on the **Hal archive server**,
-`https://archive.halsail.com` — a read-only, public, login-free archive that the
-HalSail subscription writes finished seasons to (a club can keep up to 20 yearly
-snapshots). It is a *separate application* from the live `halsail.com` site, with
-a different URL scheme and renderer.
+The captures come from DBSC's published HalSail results, on one of two sites:
 
-## Account and datasets
+- **2022–2025**: the **Hal archive server**, `https://archive.halsail.com` — a
+  read-only, public, login-free archive that the HalSail subscription writes
+  finished seasons to (a club can keep up to 20 yearly snapshots). It is a
+  *separate application* from the live `halsail.com` site, with a different URL
+  scheme and renderer.
+- **2026**: the **live site**, `https://halsail.com`, captured after the season
+  ended and before it reached the archive. See [The live site](#the-live-site).
+
+The endpoints of both are described in full in the app repo's
+`docs/notes/halsail/querying-public-results.md`.
+
+## The archive
+
+### Account and datasets
 
 - **Account** (`DSKey` owner): `1426` — Dublin Bay Sailing Club.
 - **Datasets** (one archived snapshot per season):
@@ -18,7 +27,7 @@ a different URL scheme and renderer.
   | `3206` | DBSC Summer Series 2023 |
   | `3123` | DBSC Summer Series 2022 |
 
-## Endpoint family (all public GET, no auth/token)
+### Endpoint family (all public GET, no auth/token)
 
 The archive renders via a four-level AJAX cascade:
 
@@ -32,14 +41,32 @@ The archive renders via a four-level AJAX cascade:
 Keys are **dataset-local** small integers (a class is `13`, not a global id), so
 they only mean anything in the context of their `{ds}`.
 
-## Provenance
+### Provenance
 
 Captured by `scripts/halsail-archive-fetch.ts`. Each `sources/<year>/catalog.json`
 records the exact `source`, `account`, `dsKey`, and `fetchedAt` for that dataset.
 The verbatim `*.html` files are stored unmodified for reproducibility.
 
-The live-site (`halsail.com`) endpoint model, which this archive variant
-parallels, is documented at `docs/notes/halsail/querying-public-results.md`.
+## The live site
+
+DBSC's club id on the live site is `3446`. Every series page,
+`GET /Result/Public/{seriesId}`, is a shell that carries the club's whole
+catalog: a `#ddRacingClasses` select of classes, and per class a
+`select#dd{classId}` of its series, grouped by whether they have results. The
+results themselves arrive from `GET /Result/_Boat/{seriesId}`. Unlike the
+archive's keys, live series ids are global.
+
+| Season | Shell captured | Classes | Series with results |
+|--------|----------------|--------:|--------------------:|
+| 2026 | `/Result/Public/95476` | 45 | 213 |
+
+One of the 2026 series HalSail files under "with results" holds only its race
+schedule (see `CLARIFICATIONS.md`).
+
+Captured by `scripts/halsail-live-capture.ts` into the same layout as an archive
+season: the shell as `sources/<year>/_public-{id}.html`, the catalog as
+`catalog.json` (which records `source`, `shellSeriesId` and `fetchedAt`), and
+each `_Boat` fragment as `results/series-{seriesId}.html`, written as received.
 
 ## DBSC Yearbook (trophy winners)
 

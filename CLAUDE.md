@@ -1,86 +1,94 @@
 # CLAUDE.md
 
-Guidance for Claude Code working in this repo. **Read `README.md` first** — it has
-the mission, the layout, the HalSail archive model, and the status tracker. This
-file covers the working conventions.
+Guidance for Claude Code working in this repo. **Read `README.md` first** —
+it has the mission, the sources, the pipeline, and the status. This file
+covers the working conventions.
 
 ## What this repo is
 
-A data pipeline, not an application. It captures DBSC's published
-[HalSail](https://halsail.com) summer-series results — verbatim from the public
-archive at `archive.halsail.com` — and (as future work) reconstructs them into
-importable `.sailscoring` files to populate a DBSC workspace in Sail Scoring. The
-end goal is to feed the **cross-series identity & ranking** features (see the app
-repo's `docs/design/horizon.md`) with real multi-year DBSC history.
+A data pipeline, not an application. It captures Dublin Bay Sailing Club's
+published HalSail results verbatim, and emits the **as-published** ingest
+config (app ADR-010) that feeds them into Sail Scoring's `dbsc` workspace,
+where they are shown as published and never re-scored.
 
-It is the DBSC counterpart of the sibling `iodai-archive` repo; the same spirit
-applies. Domain background (handicap systems, fleets, tandem series) lives in the
-app repo under `../sailscoring/docs/` and `../sailscoring/reference/`.
+It is a sibling of `bray-archive`, `irish-sailing-archive`, `hyc-archive`,
+`iodai-archive` and the other archive repos, and closest in shape to
+`bray-archive`, the other HalSail archive. Unlike Bray's hand-curated series
+list, DBSC's series are derived from HalSail's own class→series catalog:
+one series per (class, year), a page per HalSail series. Domain background
+lives in the app repo under `../sailscoring/docs/`.
 
 ## Commands
 
 ```
 pnpm install
-pnpm capture --map-only     # archive (archive.halsail.com): Stage A map
-pnpm capture                # archive: Stage B, every results table (~983 files)
-pnpm capture --year=2025    # one dataset
-
-pnpm fetch                  # 2026 live (halsail.com): refresh result fragments
-pnpm to-sailscoring [day]   # 2026 live: fragments → .sailscoring
-pnpm compare [day]          # 2026 live: parity check vs published standings
-pnpm test                   # vitest (parser + converter)
+pnpm capture --year=2025          # a season on archive.halsail.com
+pnpm capture:live --year=2026     # a season still on halsail.com
+pnpm emit-as-published            # catalogs + captures → as-published.config.json
+pnpm typecheck
 ```
 
-Two pipelines share this repo: the **archive** capture (2022–2025, frozen, under
-`sources/<year>/`) and the **2026 live-parity** loop (`sources/2026-live/`). All
-are TypeScript run via `tsx`/`vitest` — node built-ins + `fetch`, no build step.
-The capture is single-threaded with a 0.75 s delay and **resumable** (a file on
-disk is reused, never re-fetched), so re-runs are cheap.
+Then, from the app checkout:
+`pnpm archive-generate ../dbsc-archive/as-published.config.json`.
 
 ## Rules that are easy to get wrong
 
-1. **Be a good citizen to the archive.** Keep the single-threaded ~0.75 s delay.
-   It is a small public server; never parallelise or hammer it. Captures are
-   frozen — re-fetch only when you have reason to believe the archive changed.
+1. **Be a good citizen to the servers.** Keep the single-threaded 0.75 s
+   delay in both captures; never parallelise. Files on disk are reused, so
+   re-runs are cheap — re-fetch only when there is reason to believe a page
+   changed.
 
-2. **Source pages are verbatim and third-party.** The `*.html` under `sources/`
-   are unmodified HalSail output, kept for reproducibility; do not edit them, and
-   do not relicense them (see README "Licensing"). Our own artifacts are the
-   `catalog.json` / `manifest.json` (normalized) — those are CC0.
+2. **Capture a finished season from the live site without waiting.** HalSail
+   writes finished seasons to `archive.halsail.com`, and there is no telling
+   how long the live pages last after that. A season captured from the live
+   site stays a live-site capture; the archive copy is worth checking only
+   for post-season corrections.
 
-3. **Keys are dataset-local.** A ClassKey/SeriesKey (e.g. `13`) only means
-   anything within its `{ds}`. Never treat them as global ids across years.
+3. **Source pages are verbatim and third-party.** The `*.html` under
+   `sources/` are unmodified HalSail output, kept for reproducibility. Do not
+   edit them, transcode them, or relicense them (see README "Licensing").
 
-4. **Only real published data.** If a result is missing from the archive, leave
-   it missing — do not fabricate, interpolate, or guess. Partial coverage is fine.
+4. **Archive keys are season-local.** An archive ClassKey or SeriesKey
+   (e.g. `13`) means something only within its season's dataset.
 
-5. **When a parity divergence is a DBSC/HalSail modelling decision (not our bug),
-   record it in [`CLARIFICATIONS.md`](CLARIFICATIONS.md)** rather than coding a
-   speculative rule. Don't guess at intent (e.g. "the scorer must have removed
-   those races") — state what's verified and ask DBSC.
+5. **Never change an emitted `key`, a page path, or a page's name.** Series
+   ids are deterministic UUIDv5 over `dbsc-archive/series/<key>`, and the
+   paths are public URLs; 2022–2025 paths are pinned in
+   `published-paths.json`, and the emitter refuses to run if a pinned page
+   goes unclaimed. Moving one is a migration — a managed 301 (app
+   `pnpm redirects`) plus a delete of the orphaned row — not a rename.
+
+6. **Never decode a capture by hand.** The emitter uses the app's
+   `decodeCapture` and HalSail parsers — the same readers `archive-generate`
+   uses — so the config can never disagree with what gets ingested.
+
+7. **Only real published data.** If a result is missing, leave it missing —
+   do not fabricate, interpolate, or guess. Dates come from the races a page
+   published, and nothing else.
+
+8. **Record every judgement call in [`CLARIFICATIONS.md`](CLARIFICATIONS.md).**
+   State what is verified, mark what is inferred, and put the rest to DBSC as
+   a question.
 
 ## Relationship to the app repo
 
-The capture, conversion, and parity tooling all live here now
-(`scripts/halsail-*.ts`, `lib/halsail/`, `tests/`). They **reuse** the app's
-scoring engine and types by relative import (`../sailscoring/lib/scoring`,
-`../sailscoring/lib/types`) rather than forking them — one canonical engine. This
-assumes the sibling app checkout exists at `../sailscoring` (the same assumption
-iodai-archive makes). The engine island is dependency-free, so `tsx`/`vitest`
-resolve it with no app `node_modules`.
+This repo assumes the sibling app checkout exists at `../sailscoring`. It
+**reuses** the app's parsers and capture decoder by relative import
+(`../sailscoring/lib/archive-kit/…`) rather than forking them. `jsdom` is a
+direct dependency here because the live capture reads the catalog with it.
 
-Two HalSail things deliberately **stay in the app** as the generic, club-agnostic
-layer: `reference/HalSail FAQ.pdf` (the product FAQ) and
-`docs/design/dbsc-parity-plan.md` (the parity design doc). The generic *parser*
-(`lib/halsail/parse-results.ts`) moved here with the rest of the pipeline; if a
-second HalSail club is ever onboarded, consider hoisting it back to a shared home.
-
-Importing a `.sailscoring` into the production workspace is a manual step a human
-performs in the app — this repo's job ends at a validated file.
+The as-published toolkit (parsers, generator, ingest client) stays in the
+app; this repo contributes captures and config, not code. Pushing to the
+production workspace is CI's job — this repo's job ends at a validated
+config. The generic notes on querying HalSail are in the app repo at
+`docs/notes/halsail/`.
 
 ## Git conventions
 
-- Commit logically (one coherent change per commit). Keep the tree consistent.
+- Commit logically (one coherent change per commit). Keep the tree
+  consistent.
+- Commit as `markbmc@gmail.com`, unsigned (`commit.gpgsign=false`).
 - **End every commit message with:**
-  `Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>`
-- **Do not push unless asked.** Commit locally; let the human review and push.
+  `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`
+- **Do not push unless asked.** Commit locally; let the human review and
+  push.
