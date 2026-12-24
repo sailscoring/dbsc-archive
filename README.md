@@ -130,6 +130,16 @@ ingest client) stays in the app: this repo contributes captures and config,
 not code. The generic HalSail notes are in the app repo at
 `docs/notes/halsail/`.
 
+## Mirror of what's published on Sail Scoring
+
+`.github/workflows/mirror-published.yml` copies what the `dbsc` workspace
+publishes on Sail Scoring into `published/` once a day: each page as stored,
+and its `.sailscoring.json` data file, laid out as below `/p/dbsc/`, with a
+`manifest.json` of every publication. It leaves out the as-published series,
+whose source is already here, and keeps the files of anything later taken down.
+Nothing in `published/` is edited by hand or ingested. The app's
+`docs/design/as-published-archives.md` describes the job.
+
 ## Licensing
 
 This repository contains three kinds of material, licensed separately:
@@ -141,6 +151,8 @@ This repository contains three kinds of material, licensed separately:
   [CC0 1.0](LICENSE-DATA) (public-domain dedication). These are extractions
   of published facts (series names, keys, structure, trophy winners), and
   facts are not copyrightable.
+- **Mirrored results** — `published/`: **not covered by either license**, for
+  the same reason as the source pages.
 - **Source pages** — the verbatim `*.html` and `*.pdf` under `sources/`, and
   the text extracted from each PDF: **not covered by either license.** These
   are HalSail result pages and dbsc.ie uploads published by DBSC, included
